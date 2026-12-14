@@ -1,6 +1,6 @@
 # Voicr
 
-> Voicr is a free, local-first macOS dictation app. Speech is transcribed on the Mac with Whisper or Apple Speech. AI rewriting is optional and uses an engine configured by the user.
+> Voicr is a free, open-source, local-first dictation app for macOS. Hold the FN key, speak, and release: Voicr transcribes the speech on the Mac with Whisper or Apple Speech, optionally rewrites it with an AI engine the user chooses, and types the result into the active app. There is no account, no subscription and no Voicr server. It is an open-source alternative to Wispr Flow, Superwhisper and Apple Dictation.
 
 ## Website
 
@@ -8,16 +8,46 @@
 - [Privacy Policy](https://voicr.pro/privacy/)
 - [Terms of Use](https://voicr.pro/terms/)
 
+## Source code
+
+- [GitHub repository](https://github.com/VoicrApp/voicr): the app's source, MIT License
+- [README](https://github.com/VoicrApp/voicr/blob/master/README.md): features, supported AI engines, privacy and FAQ
+- [Changelog](https://github.com/VoicrApp/voicr/blob/master/CHANGELOG.md): what changed in each release
+- [Technical specification](https://github.com/VoicrApp/voicr/blob/master/SPEC.md): architecture, settings and network surface
+
 ## Product facts
 
 - Latest version: [Voicr 3.2.1](https://download.voicr.pro/voicr_3_2_1.dmg)
-- Platform: macOS 14 or later on Apple Silicon
+- Price: free; no subscriptions, plans, or usage limits
+- Platform: macOS 14 or later on Apple Silicon; Apple Speech and Apple Intelligence need macOS 26
 - Registration: no user account is required
 - Source code: open source under the MIT License, https://github.com/VoicrApp/voicr
-- Billing: no subscriptions, plans, or usage limits
-- Transcription: runs on the user's Mac; audio is not sent to a Voicr server
-- AI: optional; Apple Intelligence and Ollama can run locally, or the user may configure a cloud provider with their own credentials
-- Offline use: dictation, notes, snippets, history, and search work without an AI engine
+- Transcription: runs on the user's Mac, with WhisperKit (four Whisper models, 460 MB to 3 GB) or Apple Speech (macOS 26, no download); audio never leaves the Mac
+- AI: optional; Apple Intelligence and Ollama run on the Mac, or the user may configure a cloud provider with their own API key
+- Offline use: dictation, notes, snippets, history, and search work without an AI engine; with Apple Intelligence or Ollama, AI rewriting works offline too
+- Languages: up to 100 dictation languages with multilingual Whisper models; the app is available in 27 languages
+- Permissions: Microphone, and Accessibility for the keyboard shortcuts and for typing into other apps
+
+## How it works
+
+- Hold FN: record, transcribe, rewrite with the configured AI engine, and type the text into the active app
+- Hold FN + Control: record and save the result as a note
+- Option + Space: rewrite the selected text in place, in any app
+- Rules: a different rewriting instruction for each app, applied automatically
+- Snippets: text expansion, with `{date}`, `{time}` and `{clipboard}` placeholders
+- Translation: with a multilingual Whisper model and English selected, speech in another language is typed in English
+- History: every dictation is saved on the Mac and searchable
+
+## Supported AI engines
+
+- On the Mac: Apple Intelligence (macOS 26), Ollama with any installed model
+- Cloud, with the user's own API key: OpenAI, Anthropic Claude, Google Gemini, xAI Grok, Groq, DeepSeek, Mistral, OpenRouter, Fireworks AI, Together AI, AWS Bedrock, Azure OpenAI, any OpenAI-compatible endpoint, any Anthropic-compatible endpoint
+
+## Privacy
+
+- Audio is transcribed on the Mac and never uploaded.
+- Text leaves the Mac only when the user chooses a cloud AI provider, and then goes directly to that provider.
+- The app has no analytics, telemetry or account. It connects only to the update check (official builds), Hugging Face for Whisper models the user downloads, and the AI provider the user configured.
 
 ## Internationalization
 
