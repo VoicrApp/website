@@ -7,6 +7,14 @@ updates:
     groups:
       nuxt:
         patterns: ["nuxt", "vue", "vue-router", "@nuxt/*", "@vue/*"]
+    # Nuxt 4 has breaking changes: upgrade by hand and test the site, not from a bot PR.
+    ignore:
+      - dependency-name: "nuxt"
+        update-types: ["version-update:semver-major"]
+      - dependency-name: "@nuxt/*"
+        update-types: ["version-update:semver-major"]
+      - dependency-name: "nitropack"
+        update-types: ["version-update:semver-major"]
   - package-ecosystem: github-actions
     directory: /
     schedule:
