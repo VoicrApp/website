@@ -15,7 +15,7 @@ const highlights = [
   <LegalPageShell
     title="Terms of Use"
     subtitle="The terms for using the free, local-first Voicr 3 app and the Voicr website."
-    updated-at="August 1, 2026"
+    updated-at="December 14, 2026"
     :highlights="highlights"
   >
     <div class="principle-block">
@@ -38,8 +38,8 @@ const highlights = [
 
     <section>
       <h2>3. Licence</h2>
-      <p>We grant you a limited, non-exclusive, non-transferable, revocable licence to install and use the App for personal or professional purposes in accordance with these Terms.</p>
-      <p>You may not resell, sublicense, redistribute, decompile, disassemble, or reverse engineer the App except where applicable law expressly permits it. You may not interfere with the App or Website, use them to violate law or another person's rights, or falsely represent that you are affiliated with Voicr.</p>
+      <p>The App is open source. Its source code is published at <a href="https://github.com/VoicrApp/voicr">github.com/VoicrApp/voicr</a> under the MIT License, which governs your use, copying, modification, and distribution of that code. The Voicr name, logo, and app icon are not covered by the MIT License; the project's <a href="https://github.com/VoicrApp/voicr/blob/master/TRADEMARKS.md">trademark notes</a> explain how they may be used.</p>
+      <p>You may not interfere with the App or Website, use them to violate law or another person's rights, or falsely represent that you are affiliated with Voicr.</p>
     </section>
 
     <section>
