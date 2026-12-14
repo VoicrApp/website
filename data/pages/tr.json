@@ -1,0 +1,80 @@
+{
+  "meta": {
+    "title": "Voicr — Mac için ücretsiz aygıt içi dikte",
+    "description": "Her Mac uygulamasında dikte edin, sesli notları kaydedin ve seçili metni iyileştirin. Voicr tamamen ücretsizdir, aygıtta çalışır ve hesap gerektirmez."
+  },
+  "shell": {
+    "eyebrow": "Ücretsiz · Aygıt içi · Hesap gerekmez",
+    "badges": [
+      { "icon": "$0", "label": "Ücretsiz" },
+      { "icon": "⌘", "label": "Aygıt içi" },
+      { "icon": "✓", "label": "Hesap gerekmez" }
+    ],
+    "headline": "Dikte, metin düzeltme ve sesli notlar için",
+    "headlineAccent": "tek bir küçük Mac uygulaması.",
+    "subtitle": "Her uygulamada yazın, fikirleri kaybolmadan yakalayın ve seçili metni basit klavye kestirmeleriyle iyileştirin. Sesiniz Mac’inizden asla ayrılmaz.",
+    "ctaLabel": "Mac için indir — Ücretsiz",
+    "ctaNote": "macOS 14+ · Apple Silicon",
+    "screenshotAlt": "Yerel dikte, notlar ve yazma araçlarını gösteren Voicr masaüstü uygulaması"
+  },
+  "features": {
+    "eyebrow": "Üç araç · Tek uygulama",
+    "title": "Düşünceden tamamlanmış metne.",
+    "subtitle": "İstediğiniz yerde dikte edin, aklınızdakini not alın veya yazdıklarınızı akışınızı bozmadan iyileştirin.",
+    "items": [
+      {
+        "id": "dictation",
+        "label": "Dikte",
+        "title": "Yazabildiğiniz her yerde konuşun.",
+        "description": "İmleci herhangi bir metin alanına getirin. fn tuşunu basılı tutun, konuşun ve bırakın. Voicr sözlerinizi aygıtınızda yazıya döker ve tam imlecinizin olduğu yere ekler.",
+        "steps": ["İmleci yerleştirin", "fn tuşunu basılı tutup konuşun", "Bırakıp metni ekleyin"],
+        "note": "Daha temiz bir metin mi istiyorsunuz? Tüm uygulamalar veya yalnızca seçtikleriniz için kısa bir düzeltme talimatı ekleyin."
+      },
+      {
+        "id": "notes",
+        "label": "Sesli Notlar",
+        "title": "Fikirleri kaybolmadan yakalayın.",
+        "description": "Control + fn tuşlarını basılı tutun, konuşun ve bırakın. Notunuz Voicr’a kaydedilir; Notlar bölümünü açtığınızda sizi bekler.",
+        "steps": ["Control + fn", "Konuşun", "Yerel olarak kaydedildi"]
+      },
+      {
+        "id": "writing",
+        "label": "Yazma Asistanı",
+        "title": "Uygulamalar arasında geçmeden metni iyileştirin.",
+        "description": "Herhangi bir Mac uygulamasında metni seçin, Option + Space tuşlarına basın ve Voicr’ın metni nasıl iyileştireceğini seçin.",
+        "steps": ["Metni seçin", "Option + Space", "Bir talimat seçin"],
+        "note": "Üslup, dilbilgisi, anlaşılırlık, çeviri veya özel iş akışları için dilediğiniz kadar özel talimat oluşturun."
+      }
+    ]
+  },
+  "makerNote": {
+    "eyebrow": "Yerel çalışır · İnsan desteği",
+    "title": "İşinizi bölmeyen bir yazılım.",
+    "body": "Bir kestirmeye bastığınızda Voicr görünür, işiniz bitince kaybolur. Dikte işlemi Mac’inizde gerçekleşir, hesap gerekmez ve isteğe bağlı yazma araçlarının metninizi nasıl işleyeceğine siz karar verirsiniz.",
+    "linkLabel": "Bir sorunuz veya fikriniz mi var? Geliştiriciye e-posta gönderin"
+  },
+  "cta": {
+    "eyebrow": "Mac için ücretsiz",
+    "title": "Klavyeye dokunmadan yazmaya hazır mısınız?",
+    "subtitle": "Voicr’ı indirin; Mac’inizin her yerinde dikte etmeye, not tutmaya ve metinlerinizi iyileştirmeye başlayın. Tamamen ücretsiz, üstelik hesap gerektirmez.",
+    "buttonLabel": "Voicr’ı indir — Ücretsiz",
+    "note": "macOS 14+ · Apple Silicon · Sürüm 3.2.1"
+  },
+  "footer": {
+    "links": [
+      {
+        "label": "Gizlilik Politikası",
+        "href": "/privacy/"
+      },
+      {
+        "label": "Kullanım Koşulları",
+        "href": "/terms/"
+      },
+      {
+        "label": "Destek",
+        "href": "#"
+      }
+    ],
+    "copyright": "© 2026 Voicr. Tüm hakları saklıdır."
+  }
+}

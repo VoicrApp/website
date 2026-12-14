@@ -1,0 +1,80 @@
+{
+  "meta": {
+    "title": "Voicr — Dettatura gratuita sul dispositivo per Mac",
+    "description": "Detta in qualsiasi app per Mac, salva note vocali e migliora il testo selezionato. Voicr è gratis, funziona sul dispositivo e non richiede account."
+  },
+  "shell": {
+    "eyebrow": "Gratis · Sul dispositivo · Senza account",
+    "badges": [
+      { "icon": "$0", "label": "Gratis" },
+      { "icon": "⌘", "label": "Sul dispositivo" },
+      { "icon": "✓", "label": "Senza account" }
+    ],
+    "headline": "Una piccola app per Mac per",
+    "headlineAccent": "dettatura, correzione del testo e note vocali.",
+    "subtitle": "Scrivi in qualsiasi app, cattura le idee prima che svaniscano e migliora il testo selezionato con semplici scorciatoie da tastiera. L’audio non lascia mai il tuo Mac.",
+    "ctaLabel": "Scarica per Mac — Gratis",
+    "ctaNote": "macOS 14+ · Apple Silicon",
+    "screenshotAlt": "App Voicr per Mac con dettatura locale, note e strumenti di scrittura"
+  },
+  "features": {
+    "eyebrow": "Tre strumenti · Un’unica app",
+    "title": "Dal pensiero al testo finito.",
+    "subtitle": "Detta ovunque, cattura un’idea o migliora ciò che hai scritto, senza interrompere il tuo flusso.",
+    "items": [
+      {
+        "id": "dictation",
+        "label": "Dettatura",
+        "title": "Detta ovunque scrivi.",
+        "description": "Posiziona il cursore in qualsiasi campo di testo. Tieni premuto fn, parla e rilascia. Voicr trascrive le tue parole sul dispositivo e le inserisce esattamente dove ti servono.",
+        "steps": ["Posiziona il cursore", "Tieni premuto fn e parla", "Rilascia per inserire"],
+        "note": "Vuoi un testo più curato? Aggiungi una breve istruzione per rifinirlo in tutte le app o solo in quelle che scegli."
+      },
+      {
+        "id": "notes",
+        "label": "Note vocali",
+        "title": "Cattura le idee prima che svaniscano.",
+        "description": "Tieni premuto Control + fn, parla e rilascia. La nota viene salvata in Voicr ed è pronta quando apri la sezione Note.",
+        "steps": ["Control + fn", "Parla", "Salvata in locale"]
+      },
+      {
+        "id": "writing",
+        "label": "Assistente alla scrittura",
+        "title": "Migliora il testo senza cambiare app.",
+        "description": "Seleziona il testo in qualsiasi app per Mac, premi Option + Space e scegli come vuoi che Voicr lo migliori.",
+        "steps": ["Seleziona il testo", "Option + Space", "Scegli un’istruzione"],
+        "note": "Crea tutte le istruzioni personalizzate che vuoi per tono, grammatica, chiarezza, traduzione o flussi di lavoro specifici."
+      }
+    ]
+  },
+  "makerNote": {
+    "eyebrow": "Elaborazione locale · Supporto umano",
+    "title": "Un software che non ti intralcia.",
+    "body": "Voicr compare quando premi una scorciatoia e scompare appena hai finito. La trascrizione avviene sul tuo Mac, non serve un account e sei tu a decidere come gli strumenti di scrittura opzionali elaborano il testo.",
+    "linkLabel": "Hai una domanda o un’idea? Scrivi a chi ha creato Voicr"
+  },
+  "cta": {
+    "eyebrow": "Gratis per Mac",
+    "title": "Vuoi scrivere senza digitare?",
+    "subtitle": "Scarica Voicr e inizia a dettare, salvare note e migliorare il testo in qualsiasi app sul tuo Mac. È completamente gratis e non richiede un account.",
+    "buttonLabel": "Scarica Voicr — Gratis",
+    "note": "macOS 14+ · Apple Silicon · Versione 3.2.1"
+  },
+  "footer": {
+    "links": [
+      {
+        "label": "Informativa sulla privacy",
+        "href": "/privacy/"
+      },
+      {
+        "label": "Termini di utilizzo",
+        "href": "/terms/"
+      },
+      {
+        "label": "Assistenza",
+        "href": "#"
+      }
+    ],
+    "copyright": "© 2026 Voicr. Tutti i diritti riservati."
+  }
+}

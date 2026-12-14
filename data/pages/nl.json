@@ -1,0 +1,80 @@
+{
+  "meta": {
+    "title": "Voicr — Gratis dicteerapp voor Mac",
+    "description": "Dicteer in elke Mac-app, bewaar spraaknotities en verbeter geselecteerde tekst. Voicr is volledig gratis, werkt lokaal en vereist geen account."
+  },
+  "shell": {
+    "eyebrow": "Gratis · Lokaal · Geen account",
+    "badges": [
+      { "icon": "$0", "label": "Gratis" },
+      { "icon": "⌘", "label": "Lokaal" },
+      { "icon": "✓", "label": "Geen account" }
+    ],
+    "headline": "Eén kleine Mac-app voor",
+    "headlineAccent": "dicteren, tekstcorrectie en spraaknotities.",
+    "subtitle": "Schrijf in elke app, leg gedachten vast voordat ze vervliegen en verbeter geselecteerde tekst met eenvoudige sneltoetsen. Je audio verlaat je Mac nooit.",
+    "ctaLabel": "Download voor Mac — Gratis",
+    "ctaNote": "macOS 14+ · Apple Silicon",
+    "screenshotAlt": "Voicr-desktopapp met lokale dicteerfunctie, notities en schrijfhulpmiddelen"
+  },
+  "features": {
+    "eyebrow": "Drie tools · Eén app",
+    "title": "Van gedachte tot verzorgde tekst.",
+    "subtitle": "Dicteer waar je maar wilt, leg een gedachte vast of verbeter wat je hebt geschreven—zonder uit je flow te raken.",
+    "items": [
+      {
+        "id": "dictation",
+        "label": "Dicteren",
+        "title": "Praat waar je ook typt.",
+        "description": "Zet je cursor in een tekstveld. Houd fn ingedrukt, spreek en laat los. Voicr zet je woorden lokaal om in tekst en voegt ze precies op de juiste plek in.",
+        "steps": ["Plaats de cursor", "Houd fn ingedrukt en spreek", "Laat los om in te voegen"],
+        "note": "Wil je verzorgdere tekst? Voeg een korte instructie toe om tekst te verfijnen, voor elke app of alleen voor apps die jij kiest."
+      },
+      {
+        "id": "notes",
+        "label": "Spraaknotities",
+        "title": "Leg ideeën vast voordat ze verdwijnen.",
+        "description": "Houd Control + fn ingedrukt, spreek en laat los. Je notitie wordt in Voicr bewaard en staat voor je klaar zodra je het onderdeel Notities opent.",
+        "steps": ["Control + fn", "Spreek", "Lokaal opgeslagen"]
+      },
+      {
+        "id": "writing",
+        "label": "Schrijfassistent",
+        "title": "Verbeter tekst zonder van app te wisselen.",
+        "description": "Selecteer tekst in een willekeurige Mac-app, druk op Option + Space en kies hoe Voicr de tekst moet verbeteren.",
+        "steps": ["Selecteer tekst", "Option + Space", "Kies een instructie"],
+        "note": "Maak zoveel aangepaste instructies als je wilt voor toon, grammatica, helderheid, vertaling of gespecialiseerde workflows."
+      }
+    ]
+  },
+  "makerNote": {
+    "eyebrow": "Lokaal voorop · Persoonlijke hulp",
+    "title": "Software die je niet in de weg zit.",
+    "body": "Voicr verschijnt zodra je een sneltoets indrukt en verdwijnt wanneer je klaar bent. Transcriptie gebeurt op je Mac, je hebt geen account nodig en jij bepaalt hoe optionele schrijffuncties je tekst verwerken.",
+    "linkLabel": "Een vraag of idee? Mail de maker"
+  },
+  "cta": {
+    "eyebrow": "Gratis voor Mac",
+    "title": "Klaar om te schrijven zonder te typen?",
+    "subtitle": "Download Voicr en begin overal op je Mac met dicteren, notities vastleggen en tekst verbeteren. Volledig gratis en zonder account.",
+    "buttonLabel": "Download Voicr — Gratis",
+    "note": "macOS 14+ · Apple Silicon · Version 3.2.1"
+  },
+  "footer": {
+    "links": [
+      {
+        "label": "Privacybeleid",
+        "href": "/privacy/"
+      },
+      {
+        "label": "Gebruiksvoorwaarden",
+        "href": "/terms/"
+      },
+      {
+        "label": "Ondersteuning",
+        "href": "#"
+      }
+    ],
+    "copyright": "© 2026 Voicr. Alle rechten voorbehouden."
+  }
+}

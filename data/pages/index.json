@@ -1,0 +1,80 @@
+{
+  "meta": {
+    "title": "Voicr — Free on-device dictation for Mac",
+    "description": "Dictate in any Mac app, save voice notes, and improve selected text. Voicr is completely free, works on-device, and requires no account."
+  },
+  "shell": {
+    "eyebrow": "Free · On-device · No account",
+    "badges": [
+      { "icon": "$0", "label": "Free" },
+      { "icon": "⌘", "label": "On-device" },
+      { "icon": "✓", "label": "No account" }
+    ],
+    "headline": "One tiny Mac app for",
+    "headlineAccent": "dictation, text correction, and voice notes.",
+    "subtitle": "Write in any app, capture thoughts before they disappear, and improve selected text with simple keyboard shortcuts. Your audio never leaves your Mac.",
+    "ctaLabel": "Download for Mac — Free",
+    "ctaNote": "macOS 14+ · Apple Silicon",
+    "screenshotAlt": "Voicr desktop app showing local dictation, notes, and writing tools"
+  },
+  "features": {
+    "eyebrow": "Three tools · One app",
+    "title": "From thought to finished text.",
+    "subtitle": "Dictate anywhere, capture a thought, or improve what you’ve written—without interrupting your flow.",
+    "items": [
+      {
+        "id": "dictation",
+        "label": "Dictation",
+        "title": "Talk wherever you type.",
+        "description": "Place your cursor in any text field. Hold fn, speak, and release. Voicr transcribes your words on-device and inserts them exactly where you need them.",
+        "steps": ["Place cursor", "Hold fn and speak", "Release to insert"],
+        "note": "Want cleaner text? Add a short polishing instruction for every app or only the apps you choose."
+      },
+      {
+        "id": "notes",
+        "label": "Voice Notes",
+        "title": "Catch ideas before they disappear.",
+        "description": "Hold Control + fn, speak, and release. Your note is saved in Voicr, ready whenever you open the Notes section.",
+        "steps": ["Control + fn", "Speak", "Saved locally"]
+      },
+      {
+        "id": "writing",
+        "label": "Writing Assistant",
+        "title": "Improve text without switching apps.",
+        "description": "Select text in any Mac app, press Option + Space, and choose how you want Voicr to improve it.",
+        "steps": ["Select text", "Option + Space", "Choose an instruction"],
+        "note": "Create as many custom instructions as you need for tone, grammar, clarity, translation, or specialized workflows."
+      }
+    ]
+  },
+  "makerNote": {
+    "eyebrow": "Local first · Human support",
+    "title": "Software that stays out of your way.",
+    "body": "Voicr appears when you press a shortcut and disappears when you’re done. Transcription happens on your Mac, no account is required, and you choose how optional writing tools process your text.",
+    "linkLabel": "Have a question or an idea? Email the maker"
+  },
+  "cta": {
+    "eyebrow": "Free for Mac",
+    "title": "Ready to write without typing?",
+    "subtitle": "Download Voicr and start dictating, capturing notes, and improving text anywhere on your Mac. Completely free, with no account required.",
+    "buttonLabel": "Download Voicr — Free",
+    "note": "macOS 14+ · Apple Silicon · Version 3.2.1"
+  },
+  "footer": {
+    "links": [
+      {
+        "label": "Privacy Policy",
+        "href": "/privacy/"
+      },
+      {
+        "label": "Terms of Use",
+        "href": "/terms/"
+      },
+      {
+        "label": "Support",
+        "href": "#"
+      }
+    ],
+    "copyright": "© 2026 Voicr. All rights reserved."
+  }
+}

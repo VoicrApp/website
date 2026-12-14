@@ -1,0 +1,80 @@
+{
+  "meta": {
+    "title": "Voicr — Dikte gratis untuk Mac, langsung di perangkat",
+    "description": "Diktekan teks di aplikasi Mac mana pun, simpan catatan suara, dan sempurnakan tulisan. Voicr sepenuhnya gratis, berjalan langsung di perangkat, tanpa akun."
+  },
+  "shell": {
+    "eyebrow": "Gratis · Di perangkat · Tanpa akun",
+    "badges": [
+      { "icon": "$0", "label": "Gratis" },
+      { "icon": "⌘", "label": "Di perangkat" },
+      { "icon": "✓", "label": "Tanpa akun" }
+    ],
+    "headline": "Satu aplikasi kecil di Mac untuk",
+    "headlineAccent": "dikte, koreksi teks, dan catatan suara.",
+    "subtitle": "Tulis di aplikasi apa pun, catat ide sebelum terlupakan, lalu sempurnakan teks pilihan dengan pintasan papan ketik sederhana. Audio Anda tidak pernah keluar dari Mac.",
+    "ctaLabel": "Unduh untuk Mac — Gratis",
+    "ctaNote": "macOS 14+ · Apple Silicon",
+    "screenshotAlt": "Aplikasi desktop Voicr yang menampilkan dikte lokal, catatan, dan alat menulis"
+  },
+  "features": {
+    "eyebrow": "Tiga alat · Satu aplikasi",
+    "title": "Dari ide hingga teks siap pakai.",
+    "subtitle": "Dikte di mana saja, simpan ide, atau sempurnakan tulisan—tanpa memutus alur kerja.",
+    "items": [
+      {
+        "id": "dictation",
+        "label": "Dikte",
+        "title": "Bicara di mana pun Anda mengetik.",
+        "description": "Letakkan kursor di bidang teks mana pun. Tahan fn, bicara, lalu lepas. Voicr mentranskripsikan ucapan langsung di perangkat dan menyisipkan teks tepat di posisi kursor.",
+        "steps": ["Letakkan kursor", "Tahan fn dan bicara", "Lepas untuk menyisipkan"],
+        "note": "Ingin teks lebih rapi? Tambahkan instruksi singkat untuk merapikan teks di semua aplikasi atau hanya aplikasi pilihan Anda."
+      },
+      {
+        "id": "notes",
+        "label": "Catatan Suara",
+        "title": "Tangkap ide sebelum terlupakan.",
+        "description": "Tahan Control + fn, bicara, lalu lepas. Catatan tersimpan di Voicr dan siap dibuka kapan saja dari bagian Catatan.",
+        "steps": ["Control + fn", "Bicara", "Tersimpan di Mac"]
+      },
+      {
+        "id": "writing",
+        "label": "Asisten Menulis",
+        "title": "Sempurnakan teks tanpa berpindah aplikasi.",
+        "description": "Pilih teks di aplikasi Mac mana pun, tekan Option + Space, lalu pilih cara Voicr menyempurnakannya.",
+        "steps": ["Pilih teks", "Option + Space", "Pilih instruksi"],
+        "note": "Buat instruksi khusus sebanyak yang Anda perlukan untuk nada, tata bahasa, kejelasan, terjemahan, atau alur kerja spesifik."
+      }
+    ]
+  },
+  "makerNote": {
+    "eyebrow": "Pemrosesan lokal · Dukungan manusia",
+    "title": "Aplikasi yang tidak mengganggu alur Anda.",
+    "body": "Voicr muncul saat Anda menekan pintasan, lalu menghilang setelah selesai. Transkripsi berlangsung di Mac Anda tanpa akun, dan Anda memegang kendali atas cara alat menulis opsional memproses teks.",
+    "linkLabel": "Ada pertanyaan atau ide? Kirim email kepada pembuatnya"
+  },
+  "cta": {
+    "eyebrow": "Gratis untuk Mac",
+    "title": "Siap menulis tanpa mengetik?",
+    "subtitle": "Unduh Voicr untuk mulai mendikte, menyimpan catatan suara, dan menyempurnakan teks di mana saja di Mac. Sepenuhnya gratis, tanpa perlu akun.",
+    "buttonLabel": "Unduh Voicr — Gratis",
+    "note": "macOS 14+ · Apple Silicon · Versi 3.2.1"
+  },
+  "footer": {
+    "links": [
+      {
+        "label": "Kebijakan Privasi",
+        "href": "/privacy/"
+      },
+      {
+        "label": "Ketentuan Penggunaan",
+        "href": "/terms/"
+      },
+      {
+        "label": "Dukungan",
+        "href": "#"
+      }
+    ],
+    "copyright": "© 2026 Voicr. Hak cipta dilindungi."
+  }
+}

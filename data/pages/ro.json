@@ -1,0 +1,80 @@
+{
+  "meta": {
+    "title": "Voicr — Dictare gratuită pe Mac, direct pe dispozitiv",
+    "description": "Dictează în orice aplicație de pe Mac, salvează notițe vocale și îmbunătățește textul selectat. Voicr este complet gratuit, local și nu cere cont."
+  },
+  "shell": {
+    "eyebrow": "Gratuit · Pe dispozitiv · Fără cont",
+    "badges": [
+      { "icon": "$0", "label": "Gratuit" },
+      { "icon": "⌘", "label": "Pe dispozitiv" },
+      { "icon": "✓", "label": "Fără cont" }
+    ],
+    "headline": "O aplicație mică pentru Mac:",
+    "headlineAccent": "dictare, corectarea textului și notițe vocale.",
+    "subtitle": "Scrie în orice aplicație, prinde ideile înainte să dispară și îmbunătățește textul selectat cu scurtături simple din tastatură. Datele audio nu părăsesc niciodată Mac-ul tău.",
+    "ctaLabel": "Descarcă pentru Mac — Gratuit",
+    "ctaNote": "macOS 14+ · Apple Silicon",
+    "screenshotAlt": "Aplicația Voicr pentru Mac, cu instrumentele locale de dictare, notițe și scriere"
+  },
+  "features": {
+    "eyebrow": "Trei instrumente · O aplicație",
+    "title": "De la idee la textul final.",
+    "subtitle": "Dictează oriunde, prinde o idee sau îmbunătățește ce ai scris — fără să-ți întrerupi ritmul.",
+    "items": [
+      {
+        "id": "dictation",
+        "label": "Dictare",
+        "title": "Vorbește oriunde scrii.",
+        "description": "Pune cursorul în orice câmp de text. Ține apăsat fn, vorbește și eliberează. Voicr îți transcrie cuvintele pe dispozitiv și le inserează exact unde ai nevoie.",
+        "steps": ["Pune cursorul", "Ține fn și vorbește", "Eliberează pentru inserare"],
+        "note": "Vrei un text mai bun? Adaugă o instrucțiune scurtă de rafinare pentru toate aplicațiile sau doar pentru cele alese."
+      },
+      {
+        "id": "notes",
+        "label": "Notițe vocale",
+        "title": "Prinde ideile înainte să dispară.",
+        "description": "Ține apăsat Control + fn, vorbește și eliberează. Notița se salvează în Voicr și te așteaptă oricând deschizi secțiunea Notițe.",
+        "steps": ["Control + fn", "Vorbește", "Salvată local"]
+      },
+      {
+        "id": "writing",
+        "label": "Asistent de scriere",
+        "title": "Îmbunătățește textul fără să schimbi aplicația.",
+        "description": "Selectează textul în orice aplicație de pe Mac, apasă Option + Space și alege cum vrei să-l îmbunătățească Voicr.",
+        "steps": ["Selectează textul", "Option + Space", "Alege o instrucțiune"],
+        "note": "Creează oricâte instrucțiuni personalizate vrei pentru ton, gramatică, claritate, traducere sau fluxuri de lucru specializate."
+      }
+    ]
+  },
+  "makerNote": {
+    "eyebrow": "Procesare locală · Suport uman",
+    "title": "Software care nu-ți stă în cale.",
+    "body": "Voicr apare când apeși o scurtătură și dispare când ai terminat. Transcrierea se face pe Mac, nu ai nevoie de cont, iar tu alegi cum îți procesează textul instrumentele opționale de scriere.",
+    "linkLabel": "Ai o întrebare sau o idee? Scrie-i creatorului"
+  },
+  "cta": {
+    "eyebrow": "Gratuit pentru Mac",
+    "title": "Gata să scrii fără să tastezi?",
+    "subtitle": "Descarcă Voicr și începe să dictezi, să salvezi notițe și să îmbunătățești text în orice aplicație de pe Mac. Complet gratuit, fără cont.",
+    "buttonLabel": "Descarcă Voicr — Gratuit",
+    "note": "macOS 14+ · Apple Silicon · Versiunea 3.2.1"
+  },
+  "footer": {
+    "links": [
+      {
+        "label": "Politica de confidențialitate",
+        "href": "/privacy/"
+      },
+      {
+        "label": "Termeni de utilizare",
+        "href": "/terms/"
+      },
+      {
+        "label": "Asistență",
+        "href": "#"
+      }
+    ],
+    "copyright": "© 2026 Voicr. Toate drepturile rezervate."
+  }
+}

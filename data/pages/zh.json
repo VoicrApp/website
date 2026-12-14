@@ -1,0 +1,80 @@
+{
+  "meta": {
+    "title": "Voicr — Mac 免费本地听写与语音输入",
+    "description": "Voicr 是一款完全免费的 Mac 本地听写应用，可在任何应用中将语音转成文字、保存语音笔记并一键润色选中文字。无需账号，音频始终留在你的 Mac 上。"
+  },
+  "shell": {
+    "eyebrow": "免费 · 本机处理 · 无需账号",
+    "badges": [
+      { "icon": "$0", "label": "完全免费" },
+      { "icon": "⌘", "label": "本机处理" },
+      { "icon": "✓", "label": "无需账号" }
+    ],
+    "headline": "一款小巧的 Mac 应用，",
+    "headlineAccent": "听写、文字润色、语音笔记全搞定。",
+    "subtitle": "在任何应用中口述输入，随手记下转瞬即逝的想法，再用简单的键盘快捷键优化选中文字。音频始终留在你的 Mac 上。",
+    "ctaLabel": "免费下载 Mac 版",
+    "ctaNote": "macOS 14+ · Apple Silicon",
+    "screenshotAlt": "Voicr 桌面应用界面，展示本地听写、笔记和写作工具"
+  },
+  "features": {
+    "eyebrow": "三项工具 · 一个应用",
+    "title": "从灵感到成稿，一气呵成。",
+    "subtitle": "随时听写、捕捉灵感，或优化已写内容，全程不打断你的工作节奏。",
+    "items": [
+      {
+        "id": "dictation",
+        "label": "听写",
+        "title": "哪里能打字，哪里就能说。",
+        "description": "将光标放在任意文本框中。按住 fn 说话，松开即可。Voicr 会在本机转写语音，并把文字准确插入光标所在位置。",
+        "steps": ["放置光标", "按住 fn 说话", "松开即插入"],
+        "note": "想让文字更顺？可以为所有应用，或仅为你选定的应用，添加一条简短的润色指令。"
+      },
+      {
+        "id": "notes",
+        "label": "语音笔记",
+        "title": "在灵感溜走前，先把它记下来。",
+        "description": "按住 Control + fn 说话，松开即可。笔记会保存在 Voicr 中，随时前往“笔记”页面查看。",
+        "steps": ["Control + fn", "说话", "已保存到本地"]
+      },
+      {
+        "id": "writing",
+        "label": "写作助手",
+        "title": "不切换应用，也能优化文字。",
+        "description": "在任意 Mac 应用中选中文字，按下 Option + Space，再选择想让 Voicr 如何处理。",
+        "steps": ["选中文字", "Option + Space", "选择一条指令"],
+        "note": "可以按需添加任意数量的自定义指令，用于调整语气、语法、表达清晰度、翻译或特定工作流程。"
+      }
+    ]
+  },
+  "makerNote": {
+    "eyebrow": "本地优先 · 真人支持",
+    "title": "需要时出现，用完即隐退。",
+    "body": "按下快捷键，Voicr 就会出现；用完后，它便安静退场。听写在 Mac 本机完成，无需账号；是否使用可选的写作工具、以及文字如何处理，都由你决定。",
+    "linkLabel": "有问题或建议？发邮件给开发者"
+  },
+  "cta": {
+    "eyebrow": "Mac 版完全免费",
+    "title": "准备好少打字、多表达了吗？",
+    "subtitle": "下载 Voicr，即可在 Mac 的任何应用中听写、记录语音笔记和优化文字。完全免费，无需账号。",
+    "buttonLabel": "免费下载 Voicr",
+    "note": "macOS 14+ · Apple Silicon · 3.2.1 版"
+  },
+  "footer": {
+    "links": [
+      {
+        "label": "隐私政策",
+        "href": "/privacy/"
+      },
+      {
+        "label": "使用条款",
+        "href": "/terms/"
+      },
+      {
+        "label": "支持",
+        "href": "#"
+      }
+    ],
+    "copyright": "© 2026 Voicr。保留所有权利。"
+  }
+}

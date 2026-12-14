@@ -1,0 +1,10 @@
+{
+  "versionNumber": 16,
+  "versionName": "3.2.1",
+  "changelog": [
+    "Fixed: API keys for cloud AI providers are now saved, so OpenAI, Anthropic Claude, Google Gemini and the other cloud providers can be set up",
+    "Updated: cloud AI providers now use their current models, and Groq works again",
+    "Fixes and improvements"
+  ],
+  "downloadURL": "https://download.voicr.pro/voicr_3_2_1.dmg"
+}

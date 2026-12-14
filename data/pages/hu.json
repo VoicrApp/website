@@ -1,0 +1,80 @@
+{
+  "meta": {
+    "title": "Voicr — Ingyenes, helyben futó diktálás Macre",
+    "description": "Diktálj bármely Mac-appban, ments hangjegyzeteket, és javítsd a kijelölt szöveget. A Voicr teljesen ingyenes, helyben fut, és nem kell hozzá fiók."
+  },
+  "shell": {
+    "eyebrow": "Ingyenes · Helyben fut · Fiók nélkül",
+    "badges": [
+      { "icon": "$0", "label": "Ingyenes" },
+      { "icon": "⌘", "label": "Helyben fut" },
+      { "icon": "✓", "label": "Nem kell fiók" }
+    ],
+    "headline": "Egy apró Mac-app",
+    "headlineAccent": "diktáláshoz, szövegjavításhoz és hangjegyzetekhez.",
+    "subtitle": "Írj bármely appban, mentsd el az ötleteidet, mielőtt elszállnak, és javítsd a kijelölt szöveget egyszerű billentyűparancsokkal. A hangod sosem hagyja el a Macedet.",
+    "ctaLabel": "Letöltés Macre — Ingyenes",
+    "ctaNote": "macOS 14+ · Apple Silicon",
+    "screenshotAlt": "A Voicr asztali appja helyben futó diktálással, jegyzetekkel és írási eszközökkel"
+  },
+  "features": {
+    "eyebrow": "Három eszköz · Egyetlen app",
+    "title": "A gondolattól a kész szövegig.",
+    "subtitle": "Diktálj bárhol, ments el egy gondolatot, vagy csiszold tovább, amit írtál — anélkül, hogy megtörnéd a lendületet.",
+    "items": [
+      {
+        "id": "dictation",
+        "label": "Diktálás",
+        "title": "Beszélj ott, ahol gépelnél.",
+        "description": "Tedd a kurzort bármely szövegmezőbe. Tartsd lenyomva az fn billentyűt, beszélj, majd engedd fel. A Voicr helyben alakítja szöveggé a szavaidat, és pontosan a kurzor helyére illeszti őket.",
+        "steps": ["Tedd a helyére a kurzort", "Tartsd az fn-t és beszélj", "Engedd fel a beillesztéshez"],
+        "note": "Tisztább szöveget szeretnél? Adj meg egy rövid finomítási utasítást minden apphoz, vagy csak azokhoz, amelyeket kiválasztasz."
+      },
+      {
+        "id": "notes",
+        "label": "Hangjegyzetek",
+        "title": "Kapd el az ötleteket, mielőtt elszállnak.",
+        "description": "Tartsd lenyomva a Control + fn billentyűket, beszélj, majd engedd fel őket. A Voicr elmenti a jegyzetedet, amelyet bármikor megtalálsz a Jegyzetek részben.",
+        "steps": ["Control + fn", "Beszélj", "Helyben mentve"]
+      },
+      {
+        "id": "writing",
+        "label": "Írássegéd",
+        "title": "Javíts szöveget appváltás nélkül.",
+        "description": "Jelölj ki szöveget bármely Mac-appban, nyomd meg az Option + Space billentyűket, majd válaszd ki, hogyan javítsa a Voicr.",
+        "steps": ["Jelöld ki a szöveget", "Option + Space", "Válassz utasítást"],
+        "note": "Hozz létre annyi egyéni utasítást, amennyire szükséged van — hangnemhez, nyelvtanhoz, érthetőséghez, fordításhoz vagy speciális munkafolyamatokhoz."
+      }
+    ]
+  },
+  "makerNote": {
+    "eyebrow": "Helyben fut · Emberi segítség",
+    "title": "Szoftver, amely nem áll az utadba.",
+    "body": "A Voicr egy billentyűparancsra megjelenik, majd eltűnik, amikor végeztél. Az átírás a Maceden történik, nincs szükség fiókra, és te szabod meg, hogyan dolgozzák fel a szövegedet az opcionális írási eszközök.",
+    "linkLabel": "Kérdésed vagy ötleted van? Írj a készítőnek"
+  },
+  "cta": {
+    "eyebrow": "Ingyenes Macre",
+    "title": "Készen állsz gépelés nélkül írni?",
+    "subtitle": "Töltsd le a Voicr appot, és diktálj, ments jegyzeteket vagy javíts szöveget bárhol a Maceden. Teljesen ingyenes, és fiók sem kell hozzá.",
+    "buttonLabel": "Voicr letöltése — Ingyenes",
+    "note": "macOS 14+ · Apple Silicon · Verzió 3.2.1"
+  },
+  "footer": {
+    "links": [
+      {
+        "label": "Adatvédelem",
+        "href": "/privacy/"
+      },
+      {
+        "label": "Felhasználási feltételek",
+        "href": "/terms/"
+      },
+      {
+        "label": "Támogatás",
+        "href": "#"
+      }
+    ],
+    "copyright": "© 2026 Voicr. Minden jog fenntartva."
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "meta": {
+    "title": "Voicr — Ứng dụng đọc chính tả miễn phí cho Mac",
+    "description": "Đọc chính tả trong mọi ứng dụng Mac, lưu ghi chú bằng giọng nói và cải thiện văn bản đã chọn. Voicr hoàn toàn miễn phí, xử lý trên máy, không cần tài khoản."
+  },
+  "shell": {
+    "eyebrow": "Miễn phí · Xử lý trên máy · Không cần tài khoản",
+    "badges": [
+      { "icon": "$0", "label": "Miễn phí" },
+      { "icon": "⌘", "label": "Xử lý trên máy" },
+      { "icon": "✓", "label": "Không cần tài khoản" }
+    ],
+    "headline": "Một ứng dụng Mac nhỏ gọn cho",
+    "headlineAccent": "đọc chính tả, chỉnh sửa văn bản và ghi chú giọng nói.",
+    "subtitle": "Viết trong mọi ứng dụng, ghi lại ý tưởng trước khi chúng vụt mất và cải thiện văn bản đã chọn bằng phím tắt đơn giản. Âm thanh của bạn không bao giờ rời khỏi máy Mac.",
+    "ctaLabel": "Tải về cho Mac — Miễn phí",
+    "ctaNote": "macOS 14+ · Apple Silicon",
+    "screenshotAlt": "Ứng dụng Voicr cho máy Mac hiển thị các công cụ đọc chính tả trên máy, ghi chú và hỗ trợ viết"
+  },
+  "features": {
+    "eyebrow": "Ba công cụ · Một ứng dụng",
+    "title": "Từ ý tưởng đến câu chữ hoàn chỉnh.",
+    "subtitle": "Đọc chính tả ở mọi nơi, ghi nhanh một ý tưởng hoặc cải thiện câu chữ đã viết—mà không ngắt mạch công việc.",
+    "items": [
+      {
+        "id": "dictation",
+        "label": "Đọc chính tả",
+        "title": "Nói ở đâu, chữ hiện ở đó.",
+        "description": "Đặt con trỏ vào bất kỳ trường văn bản nào. Giữ fn, nói rồi thả. Voicr chuyển lời nói thành văn bản ngay trên máy và chèn chính xác tại vị trí con trỏ.",
+        "steps": ["Đặt con trỏ", "Giữ fn và nói", "Thả để chèn"],
+        "note": "Muốn câu chữ trau chuốt hơn? Thêm hướng dẫn ngắn để chỉnh sửa trong mọi ứng dụng hoặc chỉ những ứng dụng bạn chọn."
+      },
+      {
+        "id": "notes",
+        "label": "Ghi chú giọng nói",
+        "title": "Ghi lại ý tưởng trước khi chúng vụt mất.",
+        "description": "Giữ Control + fn, nói rồi thả. Ghi chú được lưu trong Voicr, sẵn sàng để bạn xem lại bất cứ lúc nào trong mục Ghi chú.",
+        "steps": ["Control + fn", "Nói", "Đã lưu trên máy"]
+      },
+      {
+        "id": "writing",
+        "label": "Trợ lý viết",
+        "title": "Cải thiện văn bản mà không cần đổi ứng dụng.",
+        "description": "Chọn văn bản trong bất kỳ ứng dụng Mac nào, nhấn Option + Space rồi chọn cách bạn muốn Voicr cải thiện nội dung.",
+        "steps": ["Chọn văn bản", "Option + Space", "Chọn một hướng dẫn"],
+        "note": "Thêm mọi hướng dẫn tùy chỉnh bạn cần—cho giọng điệu, ngữ pháp, độ rõ ràng, bản dịch hay quy trình chuyên biệt."
+      }
+    ]
+  },
+  "makerNote": {
+    "eyebrow": "Xử lý trên máy · Hỗ trợ trực tiếp",
+    "title": "Luôn sẵn sàng, không làm phiền.",
+    "body": "Voicr xuất hiện khi bạn nhấn phím tắt và biến mất khi công việc xong. Quá trình chuyển giọng nói thành văn bản diễn ra trên máy Mac, không cần tài khoản, và bạn quyết định cách các công cụ viết tùy chọn xử lý văn bản.",
+    "linkLabel": "Bạn có câu hỏi hay ý tưởng? Gửi email cho người tạo ứng dụng"
+  },
+  "cta": {
+    "eyebrow": "Miễn phí cho Mac",
+    "title": "Sẵn sàng viết mà không cần gõ?",
+    "subtitle": "Tải Voicr về để đọc chính tả, ghi nhanh ý tưởng và cải thiện văn bản ở bất cứ đâu trên Mac. Hoàn toàn miễn phí, không cần tài khoản.",
+    "buttonLabel": "Tải Voicr về — Miễn phí",
+    "note": "macOS 14+ · Apple Silicon · Phiên bản 3.2.1"
+  },
+  "footer": {
+    "links": [
+      {
+        "label": "Chính sách quyền riêng tư",
+        "href": "/privacy/"
+      },
+      {
+        "label": "Điều khoản sử dụng",
+        "href": "/terms/"
+      },
+      {
+        "label": "Hỗ trợ",
+        "href": "#"
+      }
+    ],
+    "copyright": "© 2026 Voicr. Bảo lưu mọi quyền."
+  }
+}

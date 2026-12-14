@@ -1,0 +1,80 @@
+{
+  "meta": {
+    "title": "Voicr — Ilmainen sanelusovellus Macille",
+    "description": "Muuta puhe tekstiksi missä tahansa Mac-apissa, tallenna äänimuistiinpanoja ja viimeistele valittu teksti. Voicr on ilmainen, toimii laitteella eikä vaadi tiliä."
+  },
+  "shell": {
+    "eyebrow": "Ilmainen · Laitteella · Ei tiliä",
+    "badges": [
+      { "icon": "$0", "label": "Ilmainen" },
+      { "icon": "⌘", "label": "Laitteella" },
+      { "icon": "✓", "label": "Ei tiliä" }
+    ],
+    "headline": "Yksi pieni Mac-appi",
+    "headlineAccent": "saneluun, tekstin korjaukseen ja äänimuistiinpanoihin.",
+    "subtitle": "Kirjoita missä tahansa apissa, tallenna ajatukset ennen kuin ne katoavat ja viimeistele valittu teksti yksinkertaisilla näppäinoikoteillä. Äänesi ei koskaan poistu Maciltasi.",
+    "ctaLabel": "Lataa Macille — ilmaiseksi",
+    "ctaNote": "macOS 14+ · Apple Silicon",
+    "screenshotAlt": "Voicr-appi, jossa näkyvät paikallinen sanelu, muistiinpanot ja kirjoitustyökalut"
+  },
+  "features": {
+    "eyebrow": "Kolme työkalua · Yksi appi",
+    "title": "Ajatuksesta valmiiksi tekstiksi.",
+    "subtitle": "Sanele missä tahansa, tallenna ajatus tai paranna tekstiäsi – keskeyttämättä työnkulkuasi.",
+    "items": [
+      {
+        "id": "dictation",
+        "label": "Sanelu",
+        "title": "Puhu siellä, missä kirjoitat.",
+        "description": "Aseta kohdistin mihin tahansa tekstikenttään. Pidä fn painettuna, puhu ja vapauta. Voicr muuntaa sanasi tekstiksi laitteella ja lisää ne juuri kohdistimen kohdalle.",
+        "steps": ["Aseta kohdistin", "Pidä fn pohjassa ja puhu", "Vapauta ja lisää teksti"],
+        "note": "Haluatko viimeistellympää tekstiä? Lisää lyhyt viimeistelyohje kaikkiin appeihin tai vain valitsemiisi."
+      },
+      {
+        "id": "notes",
+        "label": "Äänimuistiinpanot",
+        "title": "Nappaa ideat talteen ennen kuin ne katoavat.",
+        "description": "Pidä Control + fn painettuna, puhu ja vapauta. Voicr tallentaa muistiinpanon, jonka löydät milloin tahansa Muistiinpanot-osiosta.",
+        "steps": ["Control + fn", "Puhu", "Tallentuu paikallisesti"]
+      },
+      {
+        "id": "writing",
+        "label": "Kirjoitusavustaja",
+        "title": "Paranna tekstiä appia vaihtamatta.",
+        "description": "Valitse teksti missä tahansa Mac-apissa, paina Option + Space ja valitse, miten Voicr parantaa sitä.",
+        "steps": ["Valitse teksti", "Option + Space", "Valitse ohje"],
+        "note": "Luo niin monta omaa ohjetta kuin tarvitset – sävyn, kieliopin tai selkeyden muokkaamiseen, kääntämiseen ja erikoistuneisiin työnkulkuihin."
+      }
+    ]
+  },
+  "makerNote": {
+    "eyebrow": "Paikallisuus ensin · Tukea ihmiseltä",
+    "title": "Ohjelmisto, joka ei tule tiellesi.",
+    "body": "Voicr tulee esiin, kun painat näppäinoikotietä, ja katoaa, kun olet valmis. Puhe muunnetaan tekstiksi Macillasi, tiliä ei tarvita ja päätät itse, miten valinnaiset kirjoitustyökalut käsittelevät tekstiäsi.",
+    "linkLabel": "Onko sinulla kysymys tai idea? Lähetä sähköpostia tekijälle"
+  },
+  "cta": {
+    "eyebrow": "Ilmainen Macille",
+    "title": "Valmis kirjoittamaan ilman näppäilyä?",
+    "subtitle": "Lataa Voicr ja sanele, tallenna muistiinpanoja sekä paranna tekstiä missä tahansa Macillasi. Täysin ilmaiseksi ja ilman tiliä.",
+    "buttonLabel": "Lataa Voicr — ilmaiseksi",
+    "note": "macOS 14+ · Apple Silicon · Versio 3.2.1"
+  },
+  "footer": {
+    "links": [
+      {
+        "label": "Tietosuojakäytäntö",
+        "href": "/privacy/"
+      },
+      {
+        "label": "Käyttöehdot",
+        "href": "/terms/"
+      },
+      {
+        "label": "Tuki",
+        "href": "#"
+      }
+    ],
+    "copyright": "© 2026 Voicr. Kaikki oikeudet pidätetään."
+  }
+}

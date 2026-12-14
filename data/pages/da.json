@@ -1,0 +1,80 @@
+{
+  "meta": {
+    "title": "Voicr – gratis dikteringsapp til Mac",
+    "description": "Diktér i alle Mac-apps, gem stemmenoter, og forbedr markeret tekst. Voicr er helt gratis, behandler din lyd på din Mac og kræver ingen konto."
+  },
+  "shell": {
+    "eyebrow": "Gratis · På enheden · Ingen konto",
+    "badges": [
+      { "icon": "$0", "label": "Gratis" },
+      { "icon": "⌘", "label": "På enheden" },
+      { "icon": "✓", "label": "Ingen konto" }
+    ],
+    "headline": "Én lille Mac-app til",
+    "headlineAccent": "diktering, tekstkorrektion og stemmenoter.",
+    "subtitle": "Skriv i alle apps, fang tankerne, før de forsvinder, og forbedr markeret tekst med enkle tastaturgenveje. Din lyd forlader aldrig din Mac.",
+    "ctaLabel": "Download til Mac — gratis",
+    "ctaNote": "macOS 14+ · Apple Silicon",
+    "screenshotAlt": "Voicr-appen med lokal diktering, stemmenoter og skriveværktøjer"
+  },
+  "features": {
+    "eyebrow": "Tre værktøjer · Én app",
+    "title": "Fra tanke til færdig tekst.",
+    "subtitle": "Diktér overalt, fang en tanke, eller forbedr det, du har skrevet – uden at miste flowet.",
+    "items": [
+      {
+        "id": "dictation",
+        "label": "Diktering",
+        "title": "Tal, dér hvor du skriver.",
+        "description": "Sæt markøren i et tekstfelt. Hold fn nede, tal, og slip. Voicr transskriberer dine ord på enheden og indsætter dem præcis dér, hvor du skal bruge dem.",
+        "steps": ["Sæt markøren", "Hold fn nede, og tal", "Slip for at indsætte"],
+        "note": "Vil du have en skarpere tekst? Tilføj en kort instruktion til finpudsning i alle apps eller kun i dem, du vælger."
+      },
+      {
+        "id": "notes",
+        "label": "Stemmenoter",
+        "title": "Fang idéer, før de forsvinder.",
+        "description": "Hold Control + fn nede, tal, og slip. Din note gemmes i Voicr og er klar, når du åbner sektionen Noter.",
+        "steps": ["Control + fn", "Tal", "Gemt lokalt"]
+      },
+      {
+        "id": "writing",
+        "label": "Skriveassistent",
+        "title": "Forbedr tekst uden at skifte app.",
+        "description": "Markér tekst i en hvilken som helst Mac-app, tryk på Option + Space, og vælg, hvordan Voicr skal forbedre den.",
+        "steps": ["Markér tekst", "Option + Space", "Vælg en instruktion"],
+        "note": "Opret alle de instruktioner, du har brug for – til tonefald, grammatik, klarhed, oversættelse eller særlige arbejdsgange."
+      }
+    ]
+  },
+  "makerNote": {
+    "eyebrow": "Lokalt først · Menneskelig support",
+    "title": "Software, der ikke kommer i vejen.",
+    "body": "Voicr vises, når du trykker på en tastaturgenvej, og forsvinder, når du er færdig. Transskriptionen sker på din Mac, du behøver ingen konto, og du vælger selv, hvordan de valgfri skriveværktøjer behandler din tekst.",
+    "linkLabel": "Har du et spørgsmål eller en idé? Skriv til udvikleren"
+  },
+  "cta": {
+    "eyebrow": "Gratis til Mac",
+    "title": "Klar til at skrive uden at taste?",
+    "subtitle": "Download Voicr, og begynd at diktere, gemme noter og forbedre tekst overalt på din Mac. Helt gratis og uden konto.",
+    "buttonLabel": "Download Voicr — gratis",
+    "note": "macOS 14+ · Apple Silicon · Version 3.2.1"
+  },
+  "footer": {
+    "links": [
+      {
+        "label": "Privatlivspolitik",
+        "href": "/privacy/"
+      },
+      {
+        "label": "Brugsvilkår",
+        "href": "/terms/"
+      },
+      {
+        "label": "Support",
+        "href": "#"
+      }
+    ],
+    "copyright": "© 2026 Voicr. Alle rettigheder forbeholdes."
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "meta": {
+    "title": "Voicr — Diktování na Macu zdarma a bez účtu",
+    "description": "Diktuj v libovolné aplikaci na Macu, ukládej hlasové poznámky a vylepšuj vybraný text. Voicr je zdarma, funguje přímo v zařízení a bez účtu."
+  },
+  "shell": {
+    "eyebrow": "Zdarma · Přímo v zařízení · Bez účtu",
+    "badges": [
+      { "icon": "$0", "label": "Zdarma" },
+      { "icon": "⌘", "label": "Přímo v zařízení" },
+      { "icon": "✓", "label": "Bez účtu" }
+    ],
+    "headline": "Jedna malá aplikace pro Mac:",
+    "headlineAccent": "diktování, oprava textu i hlasové poznámky.",
+    "subtitle": "Piš v jakékoli aplikaci, zachyť myšlenky, než zmizí, a vylepši vybraný text pomocí jednoduchých klávesových zkratek. Zvuk nikdy neopustí tvůj Mac.",
+    "ctaLabel": "Stáhnout pro Mac — zdarma",
+    "ctaNote": "macOS 14+ · Apple Silicon",
+    "screenshotAlt": "Aplikace Voicr pro Mac s lokálním diktováním, poznámkami a nástroji pro psaní"
+  },
+  "features": {
+    "eyebrow": "Tři nástroje · Jedna aplikace",
+    "title": "Od myšlenky k hotovému textu.",
+    "subtitle": "Diktuj kdekoli, zachyť nápad nebo vylepši napsaný text – aniž ztratíš tempo.",
+    "items": [
+      {
+        "id": "dictation",
+        "label": "Diktování",
+        "title": "Mluv všude, kde píšeš.",
+        "description": "Umísti kurzor do libovolného textového pole. Podrž fn, mluv a pusť. Voicr přepíše tvá slova přímo na Macu a vloží je přesně tam, kam potřebuješ.",
+        "steps": ["Umísti kurzor", "Podrž fn a mluv", "Pusť – text se vloží"],
+        "note": "Chceš uhlazenější text? Přidej krátký pokyn k úpravě pro všechny aplikace, nebo jen pro ty, které si vybereš."
+      },
+      {
+        "id": "notes",
+        "label": "Hlasové poznámky",
+        "title": "Zachyť nápady, než zmizí.",
+        "description": "Podrž Control + fn, mluv a pusť. Poznámka se uloží do Voicr a najdeš ji kdykoli v sekci Poznámky.",
+        "steps": ["Control + fn", "Mluv", "Uloženo na Macu"]
+      },
+      {
+        "id": "writing",
+        "label": "Asistent psaní",
+        "title": "Vylepši text bez přepínání aplikací.",
+        "description": "Vyber text v libovolné aplikaci na Macu, stiskni Option + Space a zvol, jak ho má Voicr upravit.",
+        "steps": ["Vyber text", "Option + Space", "Zvol pokyn"],
+        "note": "Přidej si libovolný počet vlastních pokynů pro tón, gramatiku, srozumitelnost, překlad nebo specifické pracovní postupy."
+      }
+    ]
+  },
+  "makerNote": {
+    "eyebrow": "Lokální zpracování · Lidská podpora",
+    "title": "Software, který ti nepřekáží.",
+    "body": "Voicr se objeví, když stiskneš zkratku, a po dokončení zase zmizí. Přepis probíhá na tvém Macu, nepotřebuješ účet a způsob zpracování textu volitelnými nástroji máš pod kontrolou.",
+    "linkLabel": "Máš dotaz nebo nápad? Napiš tvůrci"
+  },
+  "cta": {
+    "eyebrow": "Zdarma pro Mac",
+    "title": "Chceš psát bez ťukání do kláves?",
+    "subtitle": "Stáhni si Voicr a diktuj, ukládej poznámky i vylepšuj text v libovolné aplikaci na Macu. Zcela zdarma a bez účtu.",
+    "buttonLabel": "Stáhnout Voicr — zdarma",
+    "note": "macOS 14+ · Apple Silicon · Verze 3.2.1"
+  },
+  "footer": {
+    "links": [
+      {
+        "label": "Zásady ochrany soukromí",
+        "href": "/privacy/"
+      },
+      {
+        "label": "Podmínky použití",
+        "href": "/terms/"
+      },
+      {
+        "label": "Podpora",
+        "href": "#"
+      }
+    ],
+    "copyright": "© 2026 Voicr. Všechna práva vyhrazena."
+  }
+}
