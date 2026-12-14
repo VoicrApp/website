@@ -15,6 +15,7 @@
     "subtitle": "Skriv i valfri app, fånga tankar innan de försvinner och förbättra markerad text med enkla kortkommandon. Ditt ljud lämnar aldrig din Mac.",
     "ctaLabel": "Ladda ner för Mac – gratis",
     "ctaNote": "macOS 14+ · Apple Silicon",
+    "sourceLabel": "Öppen källkod på GitHub",
     "screenshotAlt": "Voicr för Mac med lokal diktering, anteckningar och skrivverktyg"
   },
   "features": {
@@ -58,7 +59,7 @@
     "title": "Redo att skriva utan tangentbordet?",
     "subtitle": "Ladda ner Voicr och börja diktera, spara röstanteckningar och förbättra text överallt på din Mac. Helt gratis och inget konto krävs.",
     "buttonLabel": "Ladda ner Voicr – gratis",
-    "note": "macOS 14+ · Apple Silicon · Version 3.2.1"
+    "note": "macOS 14+ · Apple Silicon · Version {version}"
   },
   "footer": {
     "links": [

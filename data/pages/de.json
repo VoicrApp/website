@@ -15,6 +15,7 @@
     "subtitle": "Schreibe in jeder App, halte flüchtige Gedanken fest und verbessere markierte Texte mit einfachen Tastenkürzeln. Deine Audiodaten bleiben auf deinem Mac.",
     "ctaLabel": "Kostenlos für Mac herunterladen",
     "ctaNote": "macOS 14+ · Apple Silicon",
+    "sourceLabel": "Open Source auf GitHub",
     "screenshotAlt": "Voicr Desktop-App mit lokaler Diktierfunktion, Notizen und Schreibwerkzeugen"
   },
   "features": {
@@ -58,7 +59,7 @@
     "title": "Bereit zu schreiben, ohne zu tippen?",
     "subtitle": "Lade Voicr herunter und diktiere, speichere Notizen und verbessere Texte überall auf deinem Mac. Komplett kostenlos und ohne Konto.",
     "buttonLabel": "Voicr kostenlos herunterladen",
-    "note": "macOS 14+ · Apple Silicon · Version 3.2.1"
+    "note": "macOS 14+ · Apple Silicon · Version {version}"
   },
   "footer": {
     "links": [

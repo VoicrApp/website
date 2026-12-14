@@ -15,6 +15,7 @@
     "subtitle": "在任何应用中口述输入，随手记下转瞬即逝的想法，再用简单的键盘快捷键优化选中文字。音频始终留在你的 Mac 上。",
     "ctaLabel": "免费下载 Mac 版",
     "ctaNote": "macOS 14+ · Apple Silicon",
+    "sourceLabel": "在 GitHub 上开源",
     "screenshotAlt": "Voicr 桌面应用界面，展示本地听写、笔记和写作工具"
   },
   "features": {
@@ -58,7 +59,7 @@
     "title": "准备好少打字、多表达了吗？",
     "subtitle": "下载 Voicr，即可在 Mac 的任何应用中听写、记录语音笔记和优化文字。完全免费，无需账号。",
     "buttonLabel": "免费下载 Voicr",
-    "note": "macOS 14+ · Apple Silicon · 3.2.1 版"
+    "note": "macOS 14+ · Apple Silicon · {version} 版"
   },
   "footer": {
     "links": [

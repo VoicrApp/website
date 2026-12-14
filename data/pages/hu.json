@@ -15,6 +15,7 @@
     "subtitle": "Írj bármely appban, mentsd el az ötleteidet, mielőtt elszállnak, és javítsd a kijelölt szöveget egyszerű billentyűparancsokkal. A hangod sosem hagyja el a Macedet.",
     "ctaLabel": "Letöltés Macre — Ingyenes",
     "ctaNote": "macOS 14+ · Apple Silicon",
+    "sourceLabel": "Nyílt forráskód a GitHubon",
     "screenshotAlt": "A Voicr asztali appja helyben futó diktálással, jegyzetekkel és írási eszközökkel"
   },
   "features": {
@@ -58,7 +59,7 @@
     "title": "Készen állsz gépelés nélkül írni?",
     "subtitle": "Töltsd le a Voicr appot, és diktálj, ments jegyzeteket vagy javíts szöveget bárhol a Maceden. Teljesen ingyenes, és fiók sem kell hozzá.",
     "buttonLabel": "Voicr letöltése — Ingyenes",
-    "note": "macOS 14+ · Apple Silicon · Verzió 3.2.1"
+    "note": "macOS 14+ · Apple Silicon · Verzió {version}"
   },
   "footer": {
     "links": [

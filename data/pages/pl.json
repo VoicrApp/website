@@ -15,6 +15,7 @@
     "subtitle": "Pisz w każdej aplikacji, zapisuj ulotne myśli i poprawiaj zaznaczony tekst za pomocą prostych skrótów klawiszowych. Dźwięk nigdy nie opuszcza Twojego Maca.",
     "ctaLabel": "Pobierz na Maca — za darmo",
     "ctaNote": "macOS 14+ · Apple Silicon",
+    "sourceLabel": "Open source na GitHubie",
     "screenshotAlt": "Aplikacja Voicr pokazująca lokalne dyktowanie, notatki i narzędzia do pisania"
   },
   "features": {
@@ -58,7 +59,7 @@
     "title": "Chcesz pisać bez klawiatury?",
     "subtitle": "Pobierz Voicr i zacznij dyktować, zapisywać notatki oraz poprawiać tekst w każdej aplikacji na Macu. Całkowicie za darmo i bez konta.",
     "buttonLabel": "Pobierz Voicr — za darmo",
-    "note": "macOS 14+ · Apple Silicon · Wersja 3.2.1"
+    "note": "macOS 14+ · Apple Silicon · Wersja {version}"
   },
   "footer": {
     "links": [

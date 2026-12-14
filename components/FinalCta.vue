@@ -1,6 +1,7 @@
 <script setup lang="ts">
 const { cta } = useContent()
-const downloadUrl = 'https://download.voicr.pro/voicr_3_2_1.dmg'
+const { downloadUrl } = useRelease()
+const note = withVersion(cta?.note)
 </script>
 
 <template>
@@ -22,7 +23,7 @@ const downloadUrl = 'https://download.voicr.pro/voicr_3_2_1.dmg'
           {{ cta.buttonLabel }}
           <span aria-hidden="true">↓</span>
         </a>
-        <p class="cta-note">{{ cta.note }}</p>
+        <p class="cta-note">{{ note }}</p>
       </div>
     </div>
   </section>

@@ -15,6 +15,7 @@
     "subtitle": "Tulis di aplikasi apa pun, catat ide sebelum terlupakan, lalu sempurnakan teks pilihan dengan pintasan papan ketik sederhana. Audio Anda tidak pernah keluar dari Mac.",
     "ctaLabel": "Unduh untuk Mac — Gratis",
     "ctaNote": "macOS 14+ · Apple Silicon",
+    "sourceLabel": "Sumber terbuka di GitHub",
     "screenshotAlt": "Aplikasi desktop Voicr yang menampilkan dikte lokal, catatan, dan alat menulis"
   },
   "features": {
@@ -58,7 +59,7 @@
     "title": "Siap menulis tanpa mengetik?",
     "subtitle": "Unduh Voicr untuk mulai mendikte, menyimpan catatan suara, dan menyempurnakan teks di mana saja di Mac. Sepenuhnya gratis, tanpa perlu akun.",
     "buttonLabel": "Unduh Voicr — Gratis",
-    "note": "macOS 14+ · Apple Silicon · Versi 3.2.1"
+    "note": "macOS 14+ · Apple Silicon · Versi {version}"
   },
   "footer": {
     "links": [

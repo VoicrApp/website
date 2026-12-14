@@ -15,6 +15,10 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 const pagesDir = path.join(root, 'data', 'pages')
 const siteUrl = 'https://voicr.pro'
 
+// The app's update feed. Its version and download link replace `{version}` in the page
+// copy and the "Latest version" line of llms.txt, so both follow every release.
+const feed = JSON.parse(fs.readFileSync(path.join(root, 'public', 'version.json'), 'utf8'))
+
 // Build tooling moves its output around depending on the deploy target, so look for
 // it rather than hardcoding a path that would only fail in CI after a long build.
 function findOutputDir() {
@@ -39,7 +43,7 @@ const INTERFACE_KEYS = new Set([
   'meta',           // becomes frontmatter
   'footer',         // navigation
   'eyebrow', 'badges', 'icon', 'label',
-  'ctaLabel', 'buttonLabel', 'linkLabel',
+  'ctaLabel', 'buttonLabel', 'linkLabel', 'sourceLabel',
   'screenshotAlt', 'links', 'href', 'copyright', 'id',
 ])
 
@@ -259,7 +263,9 @@ function write(routePath, markdown) {
 
 // Homepages: English at /, each locale at /{lang}/.
 for (const locale of ['index', ...locales]) {
-  const content = JSON.parse(fs.readFileSync(path.join(pagesDir, `${locale}.json`), 'utf8'))
+  const content = JSON.parse(
+    fs.readFileSync(path.join(pagesDir, `${locale}.json`), 'utf8').replaceAll('{version}', feed.versionName),
+  )
   const lang = locale === 'index' ? 'en' : locale
   const routePath = locale === 'index' ? '/' : `/${locale}/`
   write(routePath, buildDocument({
@@ -307,6 +313,18 @@ for (const routePath of englishRoutes) {
 }
 const fullText = `${full.join('\n').replace(/\n{3,}/g, '\n\n')}\n`
 fs.writeFileSync(path.join(outputDir, 'llms-full.txt'), fullText)
+
+// llms.txt is copied from public/; point its "Latest version" line at the feed.
+const llmsPath = path.join(outputDir, 'llms.txt')
+const llms = fs.readFileSync(llmsPath, 'utf8')
+const latestLine = /^- Latest version: .*$/m
+if (latestLine.test(llms)) {
+  fs.writeFileSync(llmsPath, llms.replace(latestLine,
+    `- Latest version: [Voicr ${feed.versionName}](${feed.downloadURL})`))
+} else {
+  console.warn('WARNING: public/llms.txt has no "- Latest version:" line to update.')
+  process.exitCode = 1
+}
 
 // Report: coverage against the sitemap, and the size reduction that is the point.
 const sitemapPath = path.join(outputDir, 'sitemap.xml')

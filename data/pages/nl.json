@@ -15,6 +15,7 @@
     "subtitle": "Schrijf in elke app, leg gedachten vast voordat ze vervliegen en verbeter geselecteerde tekst met eenvoudige sneltoetsen. Je audio verlaat je Mac nooit.",
     "ctaLabel": "Download voor Mac — Gratis",
     "ctaNote": "macOS 14+ · Apple Silicon",
+    "sourceLabel": "Open source op GitHub",
     "screenshotAlt": "Voicr-desktopapp met lokale dicteerfunctie, notities en schrijfhulpmiddelen"
   },
   "features": {
@@ -58,7 +59,7 @@
     "title": "Klaar om te schrijven zonder te typen?",
     "subtitle": "Download Voicr en begin overal op je Mac met dicteren, notities vastleggen en tekst verbeteren. Volledig gratis en zonder account.",
     "buttonLabel": "Download Voicr — Gratis",
-    "note": "macOS 14+ · Apple Silicon · Version 3.2.1"
+    "note": "macOS 14+ · Apple Silicon · Version {version}"
   },
   "footer": {
     "links": [

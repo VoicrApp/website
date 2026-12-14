@@ -15,6 +15,7 @@
     "subtitle": "Scrie în orice aplicație, prinde ideile înainte să dispară și îmbunătățește textul selectat cu scurtături simple din tastatură. Datele audio nu părăsesc niciodată Mac-ul tău.",
     "ctaLabel": "Descarcă pentru Mac — Gratuit",
     "ctaNote": "macOS 14+ · Apple Silicon",
+    "sourceLabel": "Cod deschis pe GitHub",
     "screenshotAlt": "Aplicația Voicr pentru Mac, cu instrumentele locale de dictare, notițe și scriere"
   },
   "features": {
@@ -58,7 +59,7 @@
     "title": "Gata să scrii fără să tastezi?",
     "subtitle": "Descarcă Voicr și începe să dictezi, să salvezi notițe și să îmbunătățești text în orice aplicație de pe Mac. Complet gratuit, fără cont.",
     "buttonLabel": "Descarcă Voicr — Gratuit",
-    "note": "macOS 14+ · Apple Silicon · Versiunea 3.2.1"
+    "note": "macOS 14+ · Apple Silicon · Versiunea {version}"
   },
   "footer": {
     "links": [
