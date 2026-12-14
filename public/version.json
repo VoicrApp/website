@@ -1,12 +1,9 @@
 {
-  "versionNumber": 17,
-  "versionName": "3.2.2",
+  "versionNumber": 18,
+  "versionName": "3.2.3",
   "changelog": [
-    "NEW: Voicr is open source under the MIT License",
-    "NEW: Settings → About links to the source code and lists the open-source licenses of the components Voicr includes",
-    "NEW: The Feedback window links to GitHub for bug reports",
-    "Updated: Only official builds check for updates. Copies built from source never contact voicr.pro",
-    "Removed: The unused voicr:// link handler left over from the 2.x sign-in"
+    "Fixed: If you enter a cloud AI key in Settings → AI Engine and press Done without testing it, Voicr now asks whether to start using it. Before, the previous engine stayed in use without saying so",
+    "Fixed: When your account with an AI provider has no credit, Voicr says so and points you to its billing settings, instead of reporting rate limiting and telling you to try again shortly"
   ],
-  "downloadURL": "https://github.com/VoicrApp/voicr/releases/download/v3.2.2/voicr_3_2_2.dmg"
+  "downloadURL": "https://github.com/VoicrApp/voicr/releases/download/v3.2.3/voicr_3_2_3.dmg"
 }
