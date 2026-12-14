@@ -15,6 +15,7 @@
     "subtitle": "Escribe en cualquier app, captura ideas antes de que desaparezcan y mejora el texto seleccionado con sencillos atajos de teclado. Tu audio nunca sale de tu Mac.",
     "ctaLabel": "Descargar para Mac — Gratis",
     "ctaNote": "macOS 14+ · Apple Silicon",
+    "sourceLabel": "Código abierto en GitHub",
     "screenshotAlt": "App de escritorio Voicr con dictado local, notas y herramientas de escritura"
   },
   "features": {
@@ -58,7 +59,7 @@
     "title": "¿Listo para escribir sin teclear?",
     "subtitle": "Descarga Voicr y empieza a dictar, guardar notas y mejorar textos en cualquier app de tu Mac. Totalmente gratis y sin necesidad de crear una cuenta.",
     "buttonLabel": "Descargar Voicr — Gratis",
-    "note": "macOS 14+ · Apple Silicon · Versión 3.2.1"
+    "note": "macOS 14+ · Apple Silicon · Versión {version}"
   },
   "footer": {
     "links": [

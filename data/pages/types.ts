@@ -11,6 +11,7 @@ export interface PageContent {
     subtitle?: string
     ctaLabel?: string
     ctaNote?: string
+    sourceLabel?: string
     screenshotAlt?: string
   }
   features?: {
@@ -37,6 +38,7 @@ export interface PageContent {
     title: string
     subtitle: string
     buttonLabel: string
+    /** `{version}` is replaced with the version in public/version.json. */
     note: string
   }
   footer: {

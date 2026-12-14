@@ -15,6 +15,7 @@
     "subtitle": "Kirjoita missä tahansa apissa, tallenna ajatukset ennen kuin ne katoavat ja viimeistele valittu teksti yksinkertaisilla näppäinoikoteillä. Äänesi ei koskaan poistu Maciltasi.",
     "ctaLabel": "Lataa Macille — ilmaiseksi",
     "ctaNote": "macOS 14+ · Apple Silicon",
+    "sourceLabel": "Avoin lähdekoodi GitHubissa",
     "screenshotAlt": "Voicr-appi, jossa näkyvät paikallinen sanelu, muistiinpanot ja kirjoitustyökalut"
   },
   "features": {
@@ -58,7 +59,7 @@
     "title": "Valmis kirjoittamaan ilman näppäilyä?",
     "subtitle": "Lataa Voicr ja sanele, tallenna muistiinpanoja sekä paranna tekstiä missä tahansa Macillasi. Täysin ilmaiseksi ja ilman tiliä.",
     "buttonLabel": "Lataa Voicr — ilmaiseksi",
-    "note": "macOS 14+ · Apple Silicon · Versio 3.2.1"
+    "note": "macOS 14+ · Apple Silicon · Versio {version}"
   },
   "footer": {
     "links": [

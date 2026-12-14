@@ -39,6 +39,7 @@ const currentLang = computed(() => {
 })
 
 const supportEmail = 'mailto:a@shelestov.com'
+const sourceUrl = SOURCE_URL
 </script>
 
 <template>
@@ -48,6 +49,7 @@ const supportEmail = 'mailto:a@shelestov.com'
         <a v-if="link.href === '#'" :href="supportEmail">{{ link.label }}</a>
         <NuxtLink v-else :to="link.href">{{ link.label }}</NuxtLink>
       </template>
+      <a :href="sourceUrl">GitHub</a>
     </nav>
 
     <nav class="footer-langs" aria-label="Language">

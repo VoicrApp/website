@@ -22,8 +22,8 @@ npm run generate   # static build in .output/public, plus sitemap.xml and the ll
 | `components/` | The landing page sections and the footer |
 | `data/pages/index.json` | English copy of the landing page |
 | `data/pages/{lang}.json` | The same copy in each other language; the shape is in `data/pages/types.ts` |
-| `composables/` | Content loading (`useContent`) and SEO tags (`useSeo`) |
-| `public/version.json` | The update feed the app reads. The app's release workflow opens a pull request here for every release; don't edit it by hand |
+| `composables/` | Content loading (`useContent`), the release feed (`useRelease`) and SEO tags (`useSeo`) |
+| `public/version.json` | The update feed the app reads, and the source of the download buttons, the version shown on the page and the "Latest version" line of `llms.txt`. The app's release workflow opens a pull request here for every release; don't edit it by hand |
 | `public/_headers` | Security headers for Cloudflare Pages |
 | `scripts/` | Sitemap, `llms.txt` and Markdown editions (run by `generate`), and an IndexNow ping (`npm run indexnow`) |
 

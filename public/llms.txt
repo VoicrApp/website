@@ -13,6 +13,7 @@
 - Latest version: [Voicr 3.2.1](https://download.voicr.pro/voicr_3_2_1.dmg)
 - Platform: macOS 14 or later on Apple Silicon
 - Registration: no user account is required
+- Source code: open source under the MIT License, https://github.com/VoicrApp/voicr
 - Billing: no subscriptions, plans, or usage limits
 - Transcription: runs on the user's Mac; audio is not sent to a Voicr server
 - AI: optional; Apple Intelligence and Ollama can run locally, or the user may configure a cloud provider with their own credentials

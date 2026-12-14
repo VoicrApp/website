@@ -15,6 +15,7 @@
     "subtitle": "どのアプリでも、話すだけで入力。ひらめきを逃さずメモし、選んだ文章もショートカットですぐに整えられます。音声がMacの外に出ることはありません。",
     "ctaLabel": "Mac版を無料ダウンロード",
     "ctaNote": "macOS 14以降 · Apple Silicon",
+    "sourceLabel": "GitHubでオープンソース公開中",
     "screenshotAlt": "ローカル音声入力、メモ、文章作成ツールを表示したVoicrデスクトップアプリ"
   },
   "features": {
@@ -58,7 +59,7 @@
     "title": "もう、タイピングだけに頼らない。",
     "subtitle": "Voicrをダウンロードして、Macのどこでも音声入力、音声メモ、文章の修正を始めましょう。完全無料で、アカウント登録も不要です。",
     "buttonLabel": "Voicrを無料ダウンロード",
-    "note": "macOS 14以降 · Apple Silicon · バージョン3.2.1"
+    "note": "macOS 14以降 · Apple Silicon · バージョン{version}"
   },
   "footer": {
     "links": [

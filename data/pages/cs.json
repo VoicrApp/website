@@ -15,6 +15,7 @@
     "subtitle": "Piš v jakékoli aplikaci, zachyť myšlenky, než zmizí, a vylepši vybraný text pomocí jednoduchých klávesových zkratek. Zvuk nikdy neopustí tvůj Mac.",
     "ctaLabel": "Stáhnout pro Mac — zdarma",
     "ctaNote": "macOS 14+ · Apple Silicon",
+    "sourceLabel": "Open source na GitHubu",
     "screenshotAlt": "Aplikace Voicr pro Mac s lokálním diktováním, poznámkami a nástroji pro psaní"
   },
   "features": {
@@ -58,7 +59,7 @@
     "title": "Chceš psát bez ťukání do kláves?",
     "subtitle": "Stáhni si Voicr a diktuj, ukládej poznámky i vylepšuj text v libovolné aplikaci na Macu. Zcela zdarma a bez účtu.",
     "buttonLabel": "Stáhnout Voicr — zdarma",
-    "note": "macOS 14+ · Apple Silicon · Verze 3.2.1"
+    "note": "macOS 14+ · Apple Silicon · Verze {version}"
   },
   "footer": {
     "links": [

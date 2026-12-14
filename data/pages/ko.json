@@ -15,6 +15,7 @@
     "subtitle": "어떤 앱에서든 말로 글을 쓰고, 떠오른 생각은 바로 기록하고, 선택한 텍스트는 간단한 키보드 단축키로 다듬으세요. 오디오는 Mac 밖으로 나가지 않습니다.",
     "ctaLabel": "Mac용 무료 다운로드",
     "ctaNote": "macOS 14+ · Apple Silicon",
+    "sourceLabel": "GitHub에서 오픈 소스로 공개",
     "screenshotAlt": "로컬 받아쓰기, 메모, 글쓰기 도구가 표시된 Voicr 데스크톱 앱"
   },
   "features": {
@@ -58,7 +59,7 @@
     "title": "타이핑 대신 말로 써볼까요?",
     "subtitle": "Voicr를 다운로드하고 Mac의 어느 앱에서든 받아쓰기, 음성 메모, 문장 교정을 시작하세요. 완전 무료이며 계정도 필요 없습니다.",
     "buttonLabel": "Voicr 무료 다운로드",
-    "note": "macOS 14+ · Apple Silicon · 버전 3.2.1"
+    "note": "macOS 14+ · Apple Silicon · 버전 {version}"
   },
   "footer": {
     "links": [

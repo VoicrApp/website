@@ -15,6 +15,7 @@
     "subtitle": "Her uygulamada yazın, fikirleri kaybolmadan yakalayın ve seçili metni basit klavye kestirmeleriyle iyileştirin. Sesiniz Mac’inizden asla ayrılmaz.",
     "ctaLabel": "Mac için indir — Ücretsiz",
     "ctaNote": "macOS 14+ · Apple Silicon",
+    "sourceLabel": "GitHub'da açık kaynak",
     "screenshotAlt": "Yerel dikte, notlar ve yazma araçlarını gösteren Voicr masaüstü uygulaması"
   },
   "features": {
@@ -58,7 +59,7 @@
     "title": "Klavyeye dokunmadan yazmaya hazır mısınız?",
     "subtitle": "Voicr’ı indirin; Mac’inizin her yerinde dikte etmeye, not tutmaya ve metinlerinizi iyileştirmeye başlayın. Tamamen ücretsiz, üstelik hesap gerektirmez.",
     "buttonLabel": "Voicr’ı indir — Ücretsiz",
-    "note": "macOS 14+ · Apple Silicon · Sürüm 3.2.1"
+    "note": "macOS 14+ · Apple Silicon · Sürüm {version}"
   },
   "footer": {
     "links": [

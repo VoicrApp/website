@@ -15,6 +15,7 @@
     "subtitle": "Viết trong mọi ứng dụng, ghi lại ý tưởng trước khi chúng vụt mất và cải thiện văn bản đã chọn bằng phím tắt đơn giản. Âm thanh của bạn không bao giờ rời khỏi máy Mac.",
     "ctaLabel": "Tải về cho Mac — Miễn phí",
     "ctaNote": "macOS 14+ · Apple Silicon",
+    "sourceLabel": "Mã nguồn mở trên GitHub",
     "screenshotAlt": "Ứng dụng Voicr cho máy Mac hiển thị các công cụ đọc chính tả trên máy, ghi chú và hỗ trợ viết"
   },
   "features": {
@@ -58,7 +59,7 @@
     "title": "Sẵn sàng viết mà không cần gõ?",
     "subtitle": "Tải Voicr về để đọc chính tả, ghi nhanh ý tưởng và cải thiện văn bản ở bất cứ đâu trên Mac. Hoàn toàn miễn phí, không cần tài khoản.",
     "buttonLabel": "Tải Voicr về — Miễn phí",
-    "note": "macOS 14+ · Apple Silicon · Phiên bản 3.2.1"
+    "note": "macOS 14+ · Apple Silicon · Phiên bản {version}"
   },
   "footer": {
     "links": [
