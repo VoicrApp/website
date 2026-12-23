@@ -54,6 +54,15 @@
     "body": "O Voicr aparece quando você pressiona um atalho e some quando termina. A transcrição acontece no Mac, sem cadastro, e você decide como as ferramentas opcionais de escrita processam seu texto.",
     "linkLabel": "Tem alguma dúvida ou ideia? Fale com quem criou o app"
   },
+  "sponsors": {
+    "eyebrow": "Patrocinadores",
+    "title": "Produtos que apoiam o Voicr.",
+    "items": [
+      { "id": "pageree", "title": "Pageree", "description": "Landing pages e formulários publicados diretamente do ChatGPT e do Claude." },
+      { "id": "hypedesk", "title": "HypeDesk", "description": "Lugares verificados para divulgar um produto." },
+      { "id": "erla", "title": "Erla", "description": "Aprendizado de idiomas com um tutor de IA." }
+    ]
+  },
   "cta": {
     "eyebrow": "Grátis para Mac",
     "title": "Pronto para escrever sem digitar?",

@@ -54,6 +54,15 @@
     "body": "Voicr dyker upp när du trycker på ett kortkommando och försvinner när du är klar. Transkriberingen sker på din Mac, inget konto krävs och du väljer hur de valfria skrivverktygen behandlar din text.",
     "linkLabel": "Har du en fråga eller idé? Mejla utvecklaren"
   },
+  "sponsors": {
+    "eyebrow": "Sponsorer",
+    "title": "Produkter som stöder Voicr.",
+    "items": [
+      { "id": "pageree", "title": "Pageree", "description": "Landningssidor och formulär, publicerade direkt från ChatGPT och Claude." },
+      { "id": "hypedesk", "title": "HypeDesk", "description": "Kontrollerade ställen att marknadsföra en produkt på." },
+      { "id": "erla", "title": "Erla", "description": "Språkinlärning med en AI-lärare." }
+    ]
+  },
   "cta": {
     "eyebrow": "Gratis för Mac",
     "title": "Redo att skriva utan tangentbordet?",

@@ -54,6 +54,15 @@
     "body": "Voicrはショートカットを押すと現れ、終われば消えます。文字起こしはMac上で完結し、アカウントは不要。必要に応じて使える文章ツールに、テキストをどう整えさせるかも自分で決められます。",
     "linkLabel": "質問やアイデアはありますか？開発者にメール"
   },
+  "sponsors": {
+    "eyebrow": "スポンサー",
+    "title": "Voicrを支えるプロダクト。",
+    "items": [
+      { "id": "pageree", "title": "Pageree", "description": "ChatGPTやClaudeから直接公開できるランディングページとフォーム。" },
+      { "id": "hypedesk", "title": "HypeDesk", "description": "プロダクトを宣伝できる、確認済みの掲載先。" },
+      { "id": "erla", "title": "Erla", "description": "AIチューターと学ぶ語学学習。" }
+    ]
+  },
   "cta": {
     "eyebrow": "Mac版は完全無料",
     "title": "もう、タイピングだけに頼らない。",

@@ -54,6 +54,15 @@
     "body": "Voicr vises, når du trykker på en tastaturgenvej, og forsvinder, når du er færdig. Transskriptionen sker på din Mac, du behøver ingen konto, og du vælger selv, hvordan de valgfri skriveværktøjer behandler din tekst.",
     "linkLabel": "Har du et spørgsmål eller en idé? Skriv til udvikleren"
   },
+  "sponsors": {
+    "eyebrow": "Sponsorer",
+    "title": "Produkter, der støtter Voicr.",
+    "items": [
+      { "id": "pageree", "title": "Pageree", "description": "Landingssider og formularer, udgivet direkte fra ChatGPT og Claude." },
+      { "id": "hypedesk", "title": "HypeDesk", "description": "Kontrollerede steder at markedsføre et produkt." },
+      { "id": "erla", "title": "Erla", "description": "Sproglæring med en AI-underviser." }
+    ]
+  },
   "cta": {
     "eyebrow": "Gratis til Mac",
     "title": "Klar til at skrive uden at taste?",

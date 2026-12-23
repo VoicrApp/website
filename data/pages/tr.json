@@ -54,6 +54,15 @@
     "body": "Bir kestirmeye bastığınızda Voicr görünür, işiniz bitince kaybolur. Dikte işlemi Mac’inizde gerçekleşir, hesap gerekmez ve isteğe bağlı yazma araçlarının metninizi nasıl işleyeceğine siz karar verirsiniz.",
     "linkLabel": "Bir sorunuz veya fikriniz mi var? Geliştiriciye e-posta gönderin"
   },
+  "sponsors": {
+    "eyebrow": "Sponsorlar",
+    "title": "Voicr’ı destekleyen ürünler.",
+    "items": [
+      { "id": "pageree", "title": "Pageree", "description": "Doğrudan ChatGPT ve Claude’dan yayınlanan açılış sayfaları ve formlar." },
+      { "id": "hypedesk", "title": "HypeDesk", "description": "Bir ürünü tanıtmak için kontrol edilmiş platformlar." },
+      { "id": "erla", "title": "Erla", "description": "Yapay zekâ öğretmeniyle dil öğrenimi." }
+    ]
+  },
   "cta": {
     "eyebrow": "Mac için ücretsiz",
     "title": "Klavyeye dokunmadan yazmaya hazır mısınız?",

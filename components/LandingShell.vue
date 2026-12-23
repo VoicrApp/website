@@ -98,6 +98,7 @@ const screenshotAlt = computed(() => {
     </main>
     <CoreFeatures />
     <MakerNote />
+    <SponsorsSection />
     <FinalCta />
     <SiteFooter />
   </div>

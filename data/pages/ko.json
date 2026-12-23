@@ -54,6 +54,15 @@
     "body": "단축키를 누르면 Voicr가 나타나고 작업이 끝나면 사라집니다. 음성 전사는 Mac에서 처리되고 계정은 필요 없으며, 선택형 글쓰기 도구가 텍스트를 처리하는 방식도 직접 결정할 수 있습니다.",
     "linkLabel": "궁금한 점이나 아이디어가 있나요? 개발자에게 이메일 보내기"
   },
+  "sponsors": {
+    "eyebrow": "스폰서",
+    "title": "Voicr를 후원하는 제품들.",
+    "items": [
+      { "id": "pageree", "title": "Pageree", "description": "ChatGPT와 Claude에서 바로 게시하는 랜딩 페이지와 양식." },
+      { "id": "hypedesk", "title": "HypeDesk", "description": "제품을 홍보할 수 있는 검증된 채널." },
+      { "id": "erla", "title": "Erla", "description": "AI 튜터와 함께하는 언어 학습." }
+    ]
+  },
   "cta": {
     "eyebrow": "Mac에서 무료",
     "title": "타이핑 대신 말로 써볼까요?",

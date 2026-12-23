@@ -54,6 +54,15 @@
     "body": "Voicr tulee esiin, kun painat näppäinoikotietä, ja katoaa, kun olet valmis. Puhe muunnetaan tekstiksi Macillasi, tiliä ei tarvita ja päätät itse, miten valinnaiset kirjoitustyökalut käsittelevät tekstiäsi.",
     "linkLabel": "Onko sinulla kysymys tai idea? Lähetä sähköpostia tekijälle"
   },
+  "sponsors": {
+    "eyebrow": "Sponsorit",
+    "title": "Tuotteet, jotka tukevat Voicria.",
+    "items": [
+      { "id": "pageree", "title": "Pageree", "description": "Laskeutumissivut ja lomakkeet, julkaistuna suoraan ChatGPT:stä ja Claudesta." },
+      { "id": "hypedesk", "title": "HypeDesk", "description": "Tarkistettuja paikkoja tuotteen markkinointiin." },
+      { "id": "erla", "title": "Erla", "description": "Kieltenopiskelua tekoälyopettajan kanssa." }
+    ]
+  },
   "cta": {
     "eyebrow": "Ilmainen Macille",
     "title": "Valmis kirjoittamaan ilman näppäilyä?",

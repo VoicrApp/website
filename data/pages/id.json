@@ -54,6 +54,15 @@
     "body": "Voicr muncul saat Anda menekan pintasan, lalu menghilang setelah selesai. Transkripsi berlangsung di Mac Anda tanpa akun, dan Anda memegang kendali atas cara alat menulis opsional memproses teks.",
     "linkLabel": "Ada pertanyaan atau ide? Kirim email kepada pembuatnya"
   },
+  "sponsors": {
+    "eyebrow": "Sponsor",
+    "title": "Produk yang mendukung Voicr.",
+    "items": [
+      { "id": "pageree", "title": "Pageree", "description": "Landing page dan formulir yang diterbitkan langsung dari ChatGPT dan Claude." },
+      { "id": "hypedesk", "title": "HypeDesk", "description": "Tempat terverifikasi untuk mempromosikan produk." },
+      { "id": "erla", "title": "Erla", "description": "Belajar bahasa dengan tutor AI." }
+    ]
+  },
   "cta": {
     "eyebrow": "Gratis untuk Mac",
     "title": "Siap menulis tanpa mengetik?",
