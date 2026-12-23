@@ -54,6 +54,15 @@
     "body": "Voicr aparece al pulsar un atajo y desaparece cuando terminas. La transcripción se realiza en tu Mac, no necesitas una cuenta y tú decides cómo procesan tu texto las herramientas de escritura opcionales.",
     "linkLabel": "¿Tienes alguna pregunta o idea? Escribe al creador"
   },
+  "sponsors": {
+    "eyebrow": "Patrocinadores",
+    "title": "Productos que apoyan a Voicr.",
+    "items": [
+      { "id": "pageree", "title": "Pageree", "description": "Landing pages y formularios publicados directamente desde ChatGPT y Claude." },
+      { "id": "hypedesk", "title": "HypeDesk", "description": "Sitios verificados para promocionar un producto." },
+      { "id": "erla", "title": "Erla", "description": "Aprendizaje de idiomas con un tutor de IA." }
+    ]
+  },
   "cta": {
     "eyebrow": "Gratis para Mac",
     "title": "¿Listo para escribir sin teclear?",

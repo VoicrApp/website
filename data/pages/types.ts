@@ -33,6 +33,15 @@ export interface PageContent {
     body: string
     linkLabel: string
   }
+  sponsors?: {
+    eyebrow: string
+    title: string
+    items: {
+      id: 'pageree' | 'hypedesk' | 'erla'
+      title: string
+      description: string
+    }[]
+  }
   cta?: {
     eyebrow: string
     title: string

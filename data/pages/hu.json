@@ -54,6 +54,15 @@
     "body": "A Voicr egy billentyűparancsra megjelenik, majd eltűnik, amikor végeztél. Az átírás a Maceden történik, nincs szükség fiókra, és te szabod meg, hogyan dolgozzák fel a szövegedet az opcionális írási eszközök.",
     "linkLabel": "Kérdésed vagy ötleted van? Írj a készítőnek"
   },
+  "sponsors": {
+    "eyebrow": "Szponzorok",
+    "title": "Termékek, amelyek támogatják a Voicrt.",
+    "items": [
+      { "id": "pageree", "title": "Pageree", "description": "Landing oldalak és űrlapok, közvetlenül a ChatGPT-ből és a Claude-ból közzétéve." },
+      { "id": "hypedesk", "title": "HypeDesk", "description": "Ellenőrzött helyek egy termék népszerűsítéséhez." },
+      { "id": "erla", "title": "Erla", "description": "Nyelvtanulás MI-tanárral." }
+    ]
+  },
   "cta": {
     "eyebrow": "Ingyenes Macre",
     "title": "Készen állsz gépelés nélkül írni?",

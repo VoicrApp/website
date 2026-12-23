@@ -54,6 +54,15 @@
     "body": "Voicr verschijnt zodra je een sneltoets indrukt en verdwijnt wanneer je klaar bent. Transcriptie gebeurt op je Mac, je hebt geen account nodig en jij bepaalt hoe optionele schrijffuncties je tekst verwerken.",
     "linkLabel": "Een vraag of idee? Mail de maker"
   },
+  "sponsors": {
+    "eyebrow": "Sponsors",
+    "title": "Producten die Voicr steunen.",
+    "items": [
+      { "id": "pageree", "title": "Pageree", "description": "Landingspagina’s en formulieren, direct gepubliceerd vanuit ChatGPT en Claude." },
+      { "id": "hypedesk", "title": "HypeDesk", "description": "Gecontroleerde plekken om een product te promoten." },
+      { "id": "erla", "title": "Erla", "description": "Talen leren met een AI-tutor." }
+    ]
+  },
   "cta": {
     "eyebrow": "Gratis voor Mac",
     "title": "Klaar om te schrijven zonder te typen?",

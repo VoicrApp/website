@@ -54,6 +54,15 @@
     "body": "按下快捷键，Voicr 就会出现；用完后，它便安静退场。听写在 Mac 本机完成，无需账号；是否使用可选的写作工具、以及文字如何处理，都由你决定。",
     "linkLabel": "有问题或建议？发邮件给开发者"
   },
+  "sponsors": {
+    "eyebrow": "赞助商",
+    "title": "支持 Voicr 的产品。",
+    "items": [
+      { "id": "pageree", "title": "Pageree", "description": "直接在 ChatGPT 和 Claude 中发布落地页和表单。" },
+      { "id": "hypedesk", "title": "HypeDesk", "description": "经过核实的产品推广渠道。" },
+      { "id": "erla", "title": "Erla", "description": "与 AI 导师一起学习语言。" }
+    ]
+  },
   "cta": {
     "eyebrow": "Mac 版完全免费",
     "title": "准备好少打字、多表达了吗？",

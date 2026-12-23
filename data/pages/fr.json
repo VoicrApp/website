@@ -54,6 +54,15 @@
     "body": "Voicr apparaît quand tu actives un raccourci, puis s’efface dès que tu as terminé. La transcription s’effectue sur ton Mac, aucun compte n’est requis, et tu choisis comment les outils de rédaction facultatifs traitent ton texte.",
     "linkLabel": "Une question ou une idée ? Écris au créateur de Voicr"
   },
+  "sponsors": {
+    "eyebrow": "Sponsors",
+    "title": "Les produits qui soutiennent Voicr.",
+    "items": [
+      { "id": "pageree", "title": "Pageree", "description": "Des landing pages et des formulaires publiés directement depuis ChatGPT et Claude." },
+      { "id": "hypedesk", "title": "HypeDesk", "description": "Des endroits vérifiés pour promouvoir un produit." },
+      { "id": "erla", "title": "Erla", "description": "L’apprentissage des langues avec un tuteur IA." }
+    ]
+  },
   "cta": {
     "eyebrow": "Gratuit sur Mac",
     "title": "Prêt à écrire sans taper ?",

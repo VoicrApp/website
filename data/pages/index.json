@@ -54,6 +54,15 @@
     "body": "Voicr appears when you press a shortcut and disappears when you’re done. Transcription happens on your Mac, no account is required, and you choose how optional writing tools process your text.",
     "linkLabel": "Have a question or an idea? Email the maker"
   },
+  "sponsors": {
+    "eyebrow": "Sponsors",
+    "title": "Products that support Voicr.",
+    "items": [
+      { "id": "pageree", "title": "Pageree", "description": "Landing pages and forms, published right from ChatGPT and Claude." },
+      { "id": "hypedesk", "title": "HypeDesk", "description": "Checked places to promote your product." },
+      { "id": "erla", "title": "Erla", "description": "Language learning with an AI tutor." }
+    ]
+  },
   "cta": {
     "eyebrow": "Free for Mac",
     "title": "Ready to write without typing?",

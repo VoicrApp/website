@@ -54,6 +54,15 @@
     "body": "Voicr pojawia się po naciśnięciu skrótu i znika, gdy skończysz. Transkrypcja odbywa się na Twoim Macu, konto nie jest potrzebne, a Ty decydujesz, jak dodatkowe narzędzia do pisania przetwarzają Twój tekst.",
     "linkLabel": "Masz pytanie lub pomysł? Napisz do twórcy"
   },
+  "sponsors": {
+    "eyebrow": "Sponsorzy",
+    "title": "Produkty, które wspierają Voicr.",
+    "items": [
+      { "id": "pageree", "title": "Pageree", "description": "Landing page’e i formularze publikowane prosto z ChatGPT i Claude." },
+      { "id": "hypedesk", "title": "HypeDesk", "description": "Sprawdzone miejsca do promocji produktu." },
+      { "id": "erla", "title": "Erla", "description": "Nauka języków z korepetytorem AI." }
+    ]
+  },
   "cta": {
     "eyebrow": "Za darmo na Maca",
     "title": "Chcesz pisać bez klawiatury?",

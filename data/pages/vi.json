@@ -54,6 +54,15 @@
     "body": "Voicr xuất hiện khi bạn nhấn phím tắt và biến mất khi công việc xong. Quá trình chuyển giọng nói thành văn bản diễn ra trên máy Mac, không cần tài khoản, và bạn quyết định cách các công cụ viết tùy chọn xử lý văn bản.",
     "linkLabel": "Bạn có câu hỏi hay ý tưởng? Gửi email cho người tạo ứng dụng"
   },
+  "sponsors": {
+    "eyebrow": "Nhà tài trợ",
+    "title": "Những sản phẩm hỗ trợ Voicr.",
+    "items": [
+      { "id": "pageree", "title": "Pageree", "description": "Landing page và biểu mẫu được xuất bản trực tiếp từ ChatGPT và Claude." },
+      { "id": "hypedesk", "title": "HypeDesk", "description": "Những nơi đã được kiểm tra để quảng bá sản phẩm." },
+      { "id": "erla", "title": "Erla", "description": "Học ngôn ngữ cùng gia sư AI." }
+    ]
+  },
   "cta": {
     "eyebrow": "Miễn phí cho Mac",
     "title": "Sẵn sàng viết mà không cần gõ?",

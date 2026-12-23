@@ -54,6 +54,15 @@
     "body": "Voicr apare când apeși o scurtătură și dispare când ai terminat. Transcrierea se face pe Mac, nu ai nevoie de cont, iar tu alegi cum îți procesează textul instrumentele opționale de scriere.",
     "linkLabel": "Ai o întrebare sau o idee? Scrie-i creatorului"
   },
+  "sponsors": {
+    "eyebrow": "Sponsori",
+    "title": "Produse care susțin Voicr.",
+    "items": [
+      { "id": "pageree", "title": "Pageree", "description": "Pagini de destinație și formulare publicate direct din ChatGPT și Claude." },
+      { "id": "hypedesk", "title": "HypeDesk", "description": "Locuri verificate pentru promovarea unui produs." },
+      { "id": "erla", "title": "Erla", "description": "Învățarea limbilor străine cu un tutore AI." }
+    ]
+  },
   "cta": {
     "eyebrow": "Gratuit pentru Mac",
     "title": "Gata să scrii fără să tastezi?",

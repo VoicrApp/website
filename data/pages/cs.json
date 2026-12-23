@@ -54,6 +54,15 @@
     "body": "Voicr se objeví, když stiskneš zkratku, a po dokončení zase zmizí. Přepis probíhá na tvém Macu, nepotřebuješ účet a způsob zpracování textu volitelnými nástroji máš pod kontrolou.",
     "linkLabel": "Máš dotaz nebo nápad? Napiš tvůrci"
   },
+  "sponsors": {
+    "eyebrow": "Sponzoři",
+    "title": "Produkty, které podporují Voicr.",
+    "items": [
+      { "id": "pageree", "title": "Pageree", "description": "Landing pages a formuláře publikované přímo z ChatGPT a Claude." },
+      { "id": "hypedesk", "title": "HypeDesk", "description": "Ověřená místa pro propagaci produktu." },
+      { "id": "erla", "title": "Erla", "description": "Výuka jazyků s AI lektorem." }
+    ]
+  },
   "cta": {
     "eyebrow": "Zdarma pro Mac",
     "title": "Chceš psát bez ťukání do kláves?",
